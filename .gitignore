@@ -1,0 +1,20 @@
+.env
+__pycache__/
+*.pyc
+*.tmp
+*.chk
+*.arc
+*.out
+experiment/raw/chrome-profile-*/
+experiment/raw/chrome-profile-*/**
+experiment/raw/uspto_model.onnx
+experiment/raw/zinc_stock.hdf5
+.opencode/node_modules/
+tools/synthex/.venv/
+cache_dir/
+wandb/
+experiment/tools/synthex/.venv/
+
+# External tool checkouts are kept locally, not embedded in this repository
+experiment/tools/synthex/
+experiment/tools/synthex-code/

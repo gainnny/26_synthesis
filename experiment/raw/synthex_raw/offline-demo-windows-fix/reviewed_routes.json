@@ -1,0 +1,35 @@
+[
+  {
+    "final_critique": {
+      "balance_check": null,
+      "is_satisfactory": true,
+      "overall_feedback": "The simulated route is internally consistent.",
+      "problematic_steps": []
+    },
+    "iterations": [],
+    "route": {
+      "format_version": "routejson-1.0",
+      "metadata": {},
+      "steps": [
+        {
+          "conditions": null,
+          "description": "Central carbon-carbon disconnection",
+          "id": "S1",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 2,
+              "map_b": 3,
+              "op": "break_bond"
+            }
+          ],
+          "rationale": null
+        }
+      ],
+      "target": "[CH3:1][CH2:2][CH2:3][CH3:4]"
+    },
+    "status": "ok",
+    "strategy": "Disconnect the central carbon-carbon bond to give two two-carbon fragments."
+  }
+]

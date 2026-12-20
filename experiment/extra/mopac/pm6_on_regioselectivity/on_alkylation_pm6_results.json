@@ -1,0 +1,938 @@
+{
+  "software": "MOPAC 23.2.5",
+  "input_intermediate_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1[O-]",
+  "atom_assignment": {
+    "numbering_basis": "Quinazoline standard numbering: N3 is the ring nitrogen directly bonded to C4 bearing the anilino substituent; N1 is the other pyrimidine-ring nitrogen.",
+    "c4_mopac_1based": 9,
+    "sites": [
+      {
+        "site": "phenolic O",
+        "atom_index_rdkit_0based": 21,
+        "atom_index_mopac_1based": 22,
+        "element": "O",
+        "mulliken_charge_e": -0.689547
+      },
+      {
+        "site": "quinazoline N1",
+        "atom_index_rdkit_0based": 5,
+        "atom_index_mopac_1based": 6,
+        "element": "N",
+        "mulliken_charge_e": -0.367476
+      },
+      {
+        "site": "quinazoline N3",
+        "atom_index_rdkit_0based": 7,
+        "atom_index_mopac_1based": 8,
+        "element": "N",
+        "mulliken_charge_e": -0.461311
+      }
+    ]
+  },
+  "phenoxide_reactive_site_charges": [
+    {
+      "site": "phenolic O",
+      "atom_index_rdkit_0based": 21,
+      "atom_index_mopac_1based": 22,
+      "element": "O",
+      "mulliken_charge_e": -0.689547
+    },
+    {
+      "site": "quinazoline N1",
+      "atom_index_rdkit_0based": 5,
+      "atom_index_mopac_1based": 6,
+      "element": "N",
+      "mulliken_charge_e": -0.367476
+    },
+    {
+      "site": "quinazoline N3",
+      "atom_index_rdkit_0based": 7,
+      "atom_index_mopac_1based": 8,
+      "element": "N",
+      "mulliken_charge_e": -0.461311
+    }
+  ],
+  "species_calculations": [
+    {
+      "id": "phenoxide",
+      "name": "deprotonated 4-anilinoquinazolinol (phenoxide)",
+      "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1[O-]",
+      "net_charge": -1,
+      "method": "MOPAC 23.2.5 PM6 PRECISE GNORM=0.1",
+      "status": "completed_normally",
+      "mopac_exit_code": 0,
+      "rdkit_version": "2026.03.6",
+      "etkdg_seed": 20261210,
+      "conformer_count": 5,
+      "selected_conformer_id": 2,
+      "selected_mmff_or_uff_energy": -3.3571070413301527,
+      "heat_of_formation_kcal_mol": -103.47324,
+      "output": "experiment\\extra\\mopac\\pm6_on_regioselectivity\\phenoxide.out",
+      "output_sha256": "705e38f038b36d9f63197c3f8760ea04a2ef7d2337daaed7e04606cbb080d06a",
+      "atomic_charges": {
+        "1": {
+          "element": "C",
+          "mulliken_charge_e": -0.16863
+        },
+        "2": {
+          "element": "O",
+          "mulliken_charge_e": -0.389836
+        },
+        "3": {
+          "element": "C",
+          "mulliken_charge_e": 0.136381
+        },
+        "4": {
+          "element": "C",
+          "mulliken_charge_e": -0.287764
+        },
+        "5": {
+          "element": "C",
+          "mulliken_charge_e": 0.121666
+        },
+        "6": {
+          "element": "N",
+          "mulliken_charge_e": -0.367476
+        },
+        "7": {
+          "element": "C",
+          "mulliken_charge_e": 0.090735
+        },
+        "8": {
+          "element": "N",
+          "mulliken_charge_e": -0.461311
+        },
+        "9": {
+          "element": "C",
+          "mulliken_charge_e": 0.281571
+        },
+        "10": {
+          "element": "N",
+          "mulliken_charge_e": -0.388997
+        },
+        "11": {
+          "element": "C",
+          "mulliken_charge_e": 0.29954
+        },
+        "12": {
+          "element": "C",
+          "mulliken_charge_e": -0.328321
+        },
+        "13": {
+          "element": "C",
+          "mulliken_charge_e": -0.099158
+        },
+        "14": {
+          "element": "C",
+          "mulliken_charge_e": 0.021976
+        },
+        "15": {
+          "element": "F",
+          "mulliken_charge_e": -0.147057
+        },
+        "16": {
+          "element": "C",
+          "mulliken_charge_e": 0.063889
+        },
+        "17": {
+          "element": "Cl",
+          "mulliken_charge_e": -0.090426
+        },
+        "18": {
+          "element": "C",
+          "mulliken_charge_e": -0.288267
+        },
+        "19": {
+          "element": "C",
+          "mulliken_charge_e": -0.041661
+        },
+        "20": {
+          "element": "C",
+          "mulliken_charge_e": -0.544306
+        },
+        "21": {
+          "element": "C",
+          "mulliken_charge_e": 0.504324
+        },
+        "22": {
+          "element": "O",
+          "mulliken_charge_e": -0.689547
+        },
+        "23": {
+          "element": "H",
+          "mulliken_charge_e": 0.121537
+        },
+        "24": {
+          "element": "H",
+          "mulliken_charge_e": 0.152345
+        },
+        "25": {
+          "element": "H",
+          "mulliken_charge_e": 0.150732
+        },
+        "26": {
+          "element": "H",
+          "mulliken_charge_e": 0.17718
+        },
+        "27": {
+          "element": "H",
+          "mulliken_charge_e": 0.166129
+        },
+        "28": {
+          "element": "H",
+          "mulliken_charge_e": 0.289683
+        },
+        "29": {
+          "element": "H",
+          "mulliken_charge_e": 0.165779
+        },
+        "30": {
+          "element": "H",
+          "mulliken_charge_e": 0.154939
+        },
+        "31": {
+          "element": "H",
+          "mulliken_charge_e": 0.235044
+        },
+        "32": {
+          "element": "H",
+          "mulliken_charge_e": 0.159307
+        }
+      },
+      "molecular_formula": "C15H10ClFN3O2-",
+      "rdkit_formal_charge": -1
+    },
+    {
+      "id": "gefitinib_o_alkyl",
+      "name": "O-alkylation product (Gefitinib)",
+      "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+      "net_charge": 0,
+      "method": "MOPAC 23.2.5 PM6 PRECISE GNORM=0.1",
+      "status": "completed_normally",
+      "mopac_exit_code": 0,
+      "rdkit_version": "2026.03.6",
+      "etkdg_seed": 20261210,
+      "conformer_count": 5,
+      "selected_conformer_id": 1,
+      "selected_mmff_or_uff_energy": 82.7867845959213,
+      "heat_of_formation_kcal_mol": -88.94027,
+      "output": "experiment\\extra\\mopac\\pm6_on_regioselectivity\\gefitinib_o_alkyl.out",
+      "output_sha256": "2c09fde503e6636a55a607a5fd54f06d6a22b426d455be8905a3781233cfd7b5",
+      "atomic_charges": {
+        "1": {
+          "element": "C",
+          "mulliken_charge_e": -0.197821
+        },
+        "2": {
+          "element": "O",
+          "mulliken_charge_e": -0.330531
+        },
+        "3": {
+          "element": "C",
+          "mulliken_charge_e": 0.282954
+        },
+        "4": {
+          "element": "C",
+          "mulliken_charge_e": -0.377634
+        },
+        "5": {
+          "element": "C",
+          "mulliken_charge_e": 0.298211
+        },
+        "6": {
+          "element": "N",
+          "mulliken_charge_e": -0.429212
+        },
+        "7": {
+          "element": "C",
+          "mulliken_charge_e": 0.225935
+        },
+        "8": {
+          "element": "N",
+          "mulliken_charge_e": -0.504118
+        },
+        "9": {
+          "element": "C",
+          "mulliken_charge_e": 0.408509
+        },
+        "10": {
+          "element": "N",
+          "mulliken_charge_e": -0.387225
+        },
+        "11": {
+          "element": "C",
+          "mulliken_charge_e": 0.224777
+        },
+        "12": {
+          "element": "C",
+          "mulliken_charge_e": -0.188517
+        },
+        "13": {
+          "element": "C",
+          "mulliken_charge_e": -0.147756
+        },
+        "14": {
+          "element": "C",
+          "mulliken_charge_e": 0.099293
+        },
+        "15": {
+          "element": "F",
+          "mulliken_charge_e": -0.122877
+        },
+        "16": {
+          "element": "C",
+          "mulliken_charge_e": 0.021814
+        },
+        "17": {
+          "element": "Cl",
+          "mulliken_charge_e": -0.047487
+        },
+        "18": {
+          "element": "C",
+          "mulliken_charge_e": -0.282609
+        },
+        "19": {
+          "element": "C",
+          "mulliken_charge_e": -0.272955
+        },
+        "20": {
+          "element": "C",
+          "mulliken_charge_e": -0.231536
+        },
+        "21": {
+          "element": "C",
+          "mulliken_charge_e": 0.191368
+        },
+        "22": {
+          "element": "O",
+          "mulliken_charge_e": -0.381052
+        },
+        "23": {
+          "element": "C",
+          "mulliken_charge_e": 0.012587
+        },
+        "24": {
+          "element": "C",
+          "mulliken_charge_e": -0.310046
+        },
+        "25": {
+          "element": "C",
+          "mulliken_charge_e": -0.136756
+        },
+        "26": {
+          "element": "N",
+          "mulliken_charge_e": -0.30498
+        },
+        "27": {
+          "element": "C",
+          "mulliken_charge_e": -0.209253
+        },
+        "28": {
+          "element": "C",
+          "mulliken_charge_e": 0.00028
+        },
+        "29": {
+          "element": "O",
+          "mulliken_charge_e": -0.455199
+        },
+        "30": {
+          "element": "C",
+          "mulliken_charge_e": 0.000239
+        },
+        "31": {
+          "element": "C",
+          "mulliken_charge_e": -0.215187
+        },
+        "32": {
+          "element": "H",
+          "mulliken_charge_e": 0.164377
+        },
+        "33": {
+          "element": "H",
+          "mulliken_charge_e": 0.148174
+        },
+        "34": {
+          "element": "H",
+          "mulliken_charge_e": 0.146052
+        },
+        "35": {
+          "element": "H",
+          "mulliken_charge_e": 0.203892
+        },
+        "36": {
+          "element": "H",
+          "mulliken_charge_e": 0.185975
+        },
+        "37": {
+          "element": "H",
+          "mulliken_charge_e": 0.27598
+        },
+        "38": {
+          "element": "H",
+          "mulliken_charge_e": 0.209288
+        },
+        "39": {
+          "element": "H",
+          "mulliken_charge_e": 0.177069
+        },
+        "40": {
+          "element": "H",
+          "mulliken_charge_e": 0.178416
+        },
+        "41": {
+          "element": "H",
+          "mulliken_charge_e": 0.155709
+        },
+        "42": {
+          "element": "H",
+          "mulliken_charge_e": 0.153254
+        },
+        "43": {
+          "element": "H",
+          "mulliken_charge_e": 0.11333
+        },
+        "44": {
+          "element": "H",
+          "mulliken_charge_e": 0.17432
+        },
+        "45": {
+          "element": "H",
+          "mulliken_charge_e": 0.146336
+        },
+        "46": {
+          "element": "H",
+          "mulliken_charge_e": 0.134867
+        },
+        "47": {
+          "element": "H",
+          "mulliken_charge_e": 0.114489
+        },
+        "48": {
+          "element": "H",
+          "mulliken_charge_e": 0.128523
+        },
+        "49": {
+          "element": "H",
+          "mulliken_charge_e": 0.13941
+        },
+        "50": {
+          "element": "H",
+          "mulliken_charge_e": 0.134018
+        },
+        "51": {
+          "element": "H",
+          "mulliken_charge_e": 0.124705
+        },
+        "52": {
+          "element": "H",
+          "mulliken_charge_e": 0.12516
+        },
+        "53": {
+          "element": "H",
+          "mulliken_charge_e": 0.131671
+        },
+        "54": {
+          "element": "H",
+          "mulliken_charge_e": 0.124164
+        },
+        "55": {
+          "element": "H",
+          "mulliken_charge_e": 0.177604
+        }
+      },
+      "molecular_formula": "C22H24ClFN4O3",
+      "rdkit_formal_charge": 0
+    },
+    {
+      "id": "quinazoline_n1_alkyl_zwitterion",
+      "name": "N1-alkylation regioisomer (phenoxide zwitterion)",
+      "smiles": "COc1cc2c(cc1[O-])c(Nc1ccc(F)c(Cl)c1)nc[n+]2CCCN1CCOCC1",
+      "net_charge": 0,
+      "method": "MOPAC 23.2.5 PM6 PRECISE GNORM=0.1",
+      "status": "completed_normally",
+      "mopac_exit_code": 0,
+      "rdkit_version": "2026.03.6",
+      "etkdg_seed": 20261210,
+      "conformer_count": 5,
+      "selected_conformer_id": 4,
+      "selected_mmff_or_uff_energy": 16.303842127534747,
+      "heat_of_formation_kcal_mol": -84.92532,
+      "output": "experiment\\extra\\mopac\\pm6_on_regioselectivity\\quinazoline_n1_alkyl_zwitterion.out",
+      "output_sha256": "a942015ea70aee6ebf428a3bf8a77ab559e7358f3b116b5334151e4d8ea47c3f",
+      "atomic_charges": {
+        "1": {
+          "element": "C",
+          "mulliken_charge_e": -0.173946
+        },
+        "2": {
+          "element": "O",
+          "mulliken_charge_e": -0.353735
+        },
+        "3": {
+          "element": "C",
+          "mulliken_charge_e": 0.192048
+        },
+        "4": {
+          "element": "C",
+          "mulliken_charge_e": -0.357611
+        },
+        "5": {
+          "element": "C",
+          "mulliken_charge_e": 0.046452
+        },
+        "6": {
+          "element": "N",
+          "mulliken_charge_e": -0.081557
+        },
+        "7": {
+          "element": "C",
+          "mulliken_charge_e": 0.108036
+        },
+        "8": {
+          "element": "N",
+          "mulliken_charge_e": -0.428524
+        },
+        "9": {
+          "element": "C",
+          "mulliken_charge_e": 0.318066
+        },
+        "10": {
+          "element": "N",
+          "mulliken_charge_e": -0.349195
+        },
+        "11": {
+          "element": "C",
+          "mulliken_charge_e": 0.213945
+        },
+        "12": {
+          "element": "C",
+          "mulliken_charge_e": -0.198803
+        },
+        "13": {
+          "element": "C",
+          "mulliken_charge_e": -0.149367
+        },
+        "14": {
+          "element": "C",
+          "mulliken_charge_e": 0.100597
+        },
+        "15": {
+          "element": "F",
+          "mulliken_charge_e": -0.122151
+        },
+        "16": {
+          "element": "C",
+          "mulliken_charge_e": 0.020721
+        },
+        "17": {
+          "element": "Cl",
+          "mulliken_charge_e": -0.039291
+        },
+        "18": {
+          "element": "C",
+          "mulliken_charge_e": -0.269292
+        },
+        "19": {
+          "element": "C",
+          "mulliken_charge_e": -0.007154
+        },
+        "20": {
+          "element": "C",
+          "mulliken_charge_e": -0.519245
+        },
+        "21": {
+          "element": "C",
+          "mulliken_charge_e": 0.501012
+        },
+        "22": {
+          "element": "O",
+          "mulliken_charge_e": -0.593861
+        },
+        "23": {
+          "element": "C",
+          "mulliken_charge_e": -0.119934
+        },
+        "24": {
+          "element": "C",
+          "mulliken_charge_e": -0.300437
+        },
+        "25": {
+          "element": "C",
+          "mulliken_charge_e": -0.14489
+        },
+        "26": {
+          "element": "N",
+          "mulliken_charge_e": -0.301008
+        },
+        "27": {
+          "element": "C",
+          "mulliken_charge_e": -0.204781
+        },
+        "28": {
+          "element": "C",
+          "mulliken_charge_e": -0.045601
+        },
+        "29": {
+          "element": "O",
+          "mulliken_charge_e": -0.440802
+        },
+        "30": {
+          "element": "C",
+          "mulliken_charge_e": -0.042353
+        },
+        "31": {
+          "element": "C",
+          "mulliken_charge_e": -0.208523
+        },
+        "32": {
+          "element": "H",
+          "mulliken_charge_e": 0.159667
+        },
+        "33": {
+          "element": "H",
+          "mulliken_charge_e": 0.158838
+        },
+        "34": {
+          "element": "H",
+          "mulliken_charge_e": 0.143197
+        },
+        "35": {
+          "element": "H",
+          "mulliken_charge_e": 0.178358
+        },
+        "36": {
+          "element": "H",
+          "mulliken_charge_e": 0.219353
+        },
+        "37": {
+          "element": "H",
+          "mulliken_charge_e": 0.296443
+        },
+        "38": {
+          "element": "H",
+          "mulliken_charge_e": 0.203746
+        },
+        "39": {
+          "element": "H",
+          "mulliken_charge_e": 0.175479
+        },
+        "40": {
+          "element": "H",
+          "mulliken_charge_e": 0.185003
+        },
+        "41": {
+          "element": "H",
+          "mulliken_charge_e": 0.176305
+        },
+        "42": {
+          "element": "H",
+          "mulliken_charge_e": 0.16064
+        },
+        "43": {
+          "element": "H",
+          "mulliken_charge_e": 0.16094
+        },
+        "44": {
+          "element": "H",
+          "mulliken_charge_e": 0.15326
+        },
+        "45": {
+          "element": "H",
+          "mulliken_charge_e": 0.167055
+        },
+        "46": {
+          "element": "H",
+          "mulliken_charge_e": 0.149793
+        },
+        "47": {
+          "element": "H",
+          "mulliken_charge_e": 0.133095
+        },
+        "48": {
+          "element": "H",
+          "mulliken_charge_e": 0.150179
+        },
+        "49": {
+          "element": "H",
+          "mulliken_charge_e": 0.14364
+        },
+        "50": {
+          "element": "H",
+          "mulliken_charge_e": 0.122063
+        },
+        "51": {
+          "element": "H",
+          "mulliken_charge_e": 0.143357
+        },
+        "52": {
+          "element": "H",
+          "mulliken_charge_e": 0.121714
+        },
+        "53": {
+          "element": "H",
+          "mulliken_charge_e": 0.145861
+        },
+        "54": {
+          "element": "H",
+          "mulliken_charge_e": 0.14947
+        },
+        "55": {
+          "element": "H",
+          "mulliken_charge_e": 0.153729
+        }
+      },
+      "molecular_formula": "C22H24ClFN4O3",
+      "rdkit_formal_charge": 0
+    },
+    {
+      "id": "quinazoline_n3_alkyl_zwitterion",
+      "name": "N3-alkylation regioisomer (phenoxide zwitterion)",
+      "smiles": "COc1cc2nc[n+](CCCN3CCOCC3)c(Nc3ccc(F)c(Cl)c3)c2cc1[O-]",
+      "net_charge": 0,
+      "method": "MOPAC 23.2.5 PM6 PRECISE GNORM=0.1",
+      "status": "completed_normally",
+      "mopac_exit_code": 0,
+      "rdkit_version": "2026.03.6",
+      "etkdg_seed": 20261210,
+      "conformer_count": 5,
+      "selected_conformer_id": 4,
+      "selected_mmff_or_uff_energy": 36.014522574351,
+      "heat_of_formation_kcal_mol": -77.59479,
+      "output": "experiment\\extra\\mopac\\pm6_on_regioselectivity\\quinazoline_n3_alkyl_zwitterion.out",
+      "output_sha256": "7eff68458c248999f962f48bd0380eedca51df13687a4072f9f4d5f94fe050df",
+      "atomic_charges": {
+        "1": {
+          "element": "C",
+          "mulliken_charge_e": -0.180702
+        },
+        "2": {
+          "element": "O",
+          "mulliken_charge_e": -0.328812
+        },
+        "3": {
+          "element": "C",
+          "mulliken_charge_e": 0.198721
+        },
+        "4": {
+          "element": "C",
+          "mulliken_charge_e": -0.362958
+        },
+        "5": {
+          "element": "C",
+          "mulliken_charge_e": 0.204429
+        },
+        "6": {
+          "element": "N",
+          "mulliken_charge_e": -0.301976
+        },
+        "7": {
+          "element": "C",
+          "mulliken_charge_e": -0.01119
+        },
+        "8": {
+          "element": "N",
+          "mulliken_charge_e": 0.005848
+        },
+        "9": {
+          "element": "C",
+          "mulliken_charge_e": -0.004071
+        },
+        "10": {
+          "element": "N",
+          "mulliken_charge_e": -0.387724
+        },
+        "11": {
+          "element": "C",
+          "mulliken_charge_e": 0.210803
+        },
+        "12": {
+          "element": "C",
+          "mulliken_charge_e": -0.249759
+        },
+        "13": {
+          "element": "C",
+          "mulliken_charge_e": -0.126413
+        },
+        "14": {
+          "element": "C",
+          "mulliken_charge_e": 0.084199
+        },
+        "15": {
+          "element": "F",
+          "mulliken_charge_e": -0.120187
+        },
+        "16": {
+          "element": "C",
+          "mulliken_charge_e": 0.032132
+        },
+        "17": {
+          "element": "Cl",
+          "mulliken_charge_e": -0.039213
+        },
+        "18": {
+          "element": "C",
+          "mulliken_charge_e": -0.269676
+        },
+        "19": {
+          "element": "C",
+          "mulliken_charge_e": 0.070502
+        },
+        "20": {
+          "element": "C",
+          "mulliken_charge_e": -0.545818
+        },
+        "21": {
+          "element": "C",
+          "mulliken_charge_e": 0.516453
+        },
+        "22": {
+          "element": "O",
+          "mulliken_charge_e": -0.548195
+        },
+        "23": {
+          "element": "C",
+          "mulliken_charge_e": -0.134543
+        },
+        "24": {
+          "element": "C",
+          "mulliken_charge_e": -0.292481
+        },
+        "25": {
+          "element": "C",
+          "mulliken_charge_e": -0.150369
+        },
+        "26": {
+          "element": "N",
+          "mulliken_charge_e": -0.323865
+        },
+        "27": {
+          "element": "C",
+          "mulliken_charge_e": -0.200295
+        },
+        "28": {
+          "element": "C",
+          "mulliken_charge_e": -0.036767
+        },
+        "29": {
+          "element": "O",
+          "mulliken_charge_e": -0.457432
+        },
+        "30": {
+          "element": "C",
+          "mulliken_charge_e": -0.008662
+        },
+        "31": {
+          "element": "C",
+          "mulliken_charge_e": -0.204532
+        },
+        "32": {
+          "element": "H",
+          "mulliken_charge_e": 0.15906
+        },
+        "33": {
+          "element": "H",
+          "mulliken_charge_e": 0.149524
+        },
+        "34": {
+          "element": "H",
+          "mulliken_charge_e": 0.159108
+        },
+        "35": {
+          "element": "H",
+          "mulliken_charge_e": 0.205478
+        },
+        "36": {
+          "element": "H",
+          "mulliken_charge_e": 0.222756
+        },
+        "37": {
+          "element": "H",
+          "mulliken_charge_e": 0.27315
+        },
+        "38": {
+          "element": "H",
+          "mulliken_charge_e": 0.178745
+        },
+        "39": {
+          "element": "H",
+          "mulliken_charge_e": 0.173964
+        },
+        "40": {
+          "element": "H",
+          "mulliken_charge_e": 0.186415
+        },
+        "41": {
+          "element": "H",
+          "mulliken_charge_e": 0.193999
+        },
+        "42": {
+          "element": "H",
+          "mulliken_charge_e": 0.175114
+        },
+        "43": {
+          "element": "H",
+          "mulliken_charge_e": 0.172959
+        },
+        "44": {
+          "element": "H",
+          "mulliken_charge_e": 0.152417
+        },
+        "45": {
+          "element": "H",
+          "mulliken_charge_e": 0.16321
+        },
+        "46": {
+          "element": "H",
+          "mulliken_charge_e": 0.143628
+        },
+        "47": {
+          "element": "H",
+          "mulliken_charge_e": 0.124727
+        },
+        "48": {
+          "element": "H",
+          "mulliken_charge_e": 0.159311
+        },
+        "49": {
+          "element": "H",
+          "mulliken_charge_e": 0.141715
+        },
+        "50": {
+          "element": "H",
+          "mulliken_charge_e": 0.139702
+        },
+        "51": {
+          "element": "H",
+          "mulliken_charge_e": 0.124917
+        },
+        "52": {
+          "element": "H",
+          "mulliken_charge_e": 0.12782
+        },
+        "53": {
+          "element": "H",
+          "mulliken_charge_e": 0.14325
+        },
+        "54": {
+          "element": "H",
+          "mulliken_charge_e": 0.138565
+        },
+        "55": {
+          "element": "H",
+          "mulliken_charge_e": 0.153021
+        }
+      },
+      "molecular_formula": "C22H24ClFN4O3",
+      "rdkit_formal_charge": 0
+    }
+  ],
+  "product_energy_comparison": {
+    "method": "gas-phase PM6 heat of formation; same neutral net charge for Gefitinib and N-alkylated zwitterions",
+    "reference": "gefitinib_o_alkyl",
+    "delta_vs_gefitinib_kcal_mol": {
+      "quinazoline_n1_alkyl_zwitterion": 4.014949999999999,
+      "quinazoline_n3_alkyl_zwitterion": 11.345479999999995
+    },
+    "interpretation_limit": "A heat-of-formation difference between separately optimized isolated isomers is not a solution-phase reaction free energy, kinetic barrier, or product ratio. It omits solvent, counterions, explicit base/alkylating reagent, ion pairing, entropy, and conformer ensembles beyond five MMFF/UFF starts."
+  },
+  "limitations": "A heat-of-formation difference between separately optimized isolated isomers is not a solution-phase reaction free energy, kinetic barrier, or product ratio. It omits solvent, counterions, explicit base/alkylating reagent, ion pairing, entropy, and conformer ensembles beyond five MMFF/UFF starts."
+}

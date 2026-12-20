@@ -1,0 +1,9 @@
+# harness=opencode
+# started_utc=2026-12-10T05:19:42.905173+00:00
+# command=['opencode', 'run', '--format', 'json'] + <shared prompt>
+# timeout_seconds=60
+
+#< CLIXML
+
+# status=timeout_60s; Exceeded the 60-second non-interactive limit; process tree terminated.
+# finished_utc=2026-12-10T05:20:43.512727+00:00

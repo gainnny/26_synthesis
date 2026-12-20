@@ -1,0 +1,10 @@
+2026-12-18 12:39:58,268 INFO START Exploratory Pilot; Python=3.13.12 RDKit=2026.03.6 scikit-learn=1.8.0 DRFP=drfp.fingerprint
+2026-12-18 12:39:58,269 INFO DRFP source=C:\Users\user\chemistry-ml\drfp_checkout\src
+2026-12-18 12:39:58,378 INFO CLEAN SNAr {'step': 'SNAr', 'input_file': 'step1_snar_raw.csv', 'output_file': 'step1_snar_clean.csv', 'before_n': 150, 'yield_out_of_range_n': 3, 'text_calculated_delta_gt_5pp_n': 5, 'text_or_calculated_yield_missing_n': 0, 'overlap_yield_and_delta_n': 1, 'overlap_yield_and_missing_n': 0, 'overlap_delta_and_missing_n': 0, 'removed_total_n': 7, 'after_n': 143}
+2026-12-18 12:39:58,405 INFO CLEAN SN2 {'step': 'SN2', 'input_file': 'step2_sn2_raw.csv', 'output_file': 'step2_sn2_clean.csv', 'before_n': 150, 'yield_out_of_range_n': 3, 'text_calculated_delta_gt_5pp_n': 4, 'text_or_calculated_yield_missing_n': 0, 'overlap_yield_and_delta_n': 0, 'overlap_yield_and_missing_n': 0, 'overlap_delta_and_missing_n': 0, 'removed_total_n': 7, 'after_n': 143}
+2026-12-18 12:40:06,110 INFO MODEL Step 1 n=143 train=114 eval=29 scaffolds=132 model_MAE=24.284 R2=-0.110 mean_baseline_MAE=23.876
+2026-12-18 12:40:12,761 INFO MODEL Step 2 n=143 train=114 eval=29 scaffolds=92 model_MAE=18.096 R2=0.135 mean_baseline_MAE=21.970
+2026-12-18 12:40:12,776 INFO SUMMARY_CSV C:\Users\user\Desktop\20251272_synthesis\experiment\extra\yield_training_data\drfp_rf_pilot_summary.csv
+2026-12-18 12:40:12,776 INFO SUMMARY_MD C:\Users\user\Desktop\20251272_synthesis\experiment\extra\yield_training_data\drfp_rf_pilot_summary.md
+2026-12-18 12:40:12,776 INFO CLEANING_LOG C:\Users\user\Desktop\20251272_synthesis\experiment\extra\yield_training_data\yield_cleaning_log.log
+2026-12-18 12:40:12,777 INFO END

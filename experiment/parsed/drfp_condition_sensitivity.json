@@ -1,0 +1,91 @@
+{
+  "model": "DRFP + RandomForestRegressor; AZ ELN 10-fold",
+  "results": [
+    {
+      "step": 1,
+      "variant": "A_reactants_only",
+      "reaction_smiles": "COc1cc2ncnc(Cl)c2cc1O.Nc1ccc(F)c(Cl)c1>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+      "condition_components": [],
+      "predictions_by_fold_percent": [
+        38.70407960884372,
+        30.564818671555557,
+        39.70196897766941,
+        36.160017203630936,
+        29.618876090286637,
+        38.52541886462664,
+        34.119256862666504,
+        33.228120626890764,
+        30.973797621348545,
+        32.736641162471315
+      ],
+      "raw_predicted_yield_percent_fold_mean": 34.433299568999004,
+      "fold_prediction_sd_percentage_points": 3.6555457727554814
+    },
+    {
+      "step": 1,
+      "variant": "B_adopted_condition",
+      "reaction_smiles": "COc1cc2ncnc(Cl)c2cc1O.Nc1ccc(F)c(Cl)c1.CC(C)O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+      "condition_components": [
+        "CC(C)O"
+      ],
+      "predictions_by_fold_percent": [
+        37.42334148662932,
+        30.31653261858036,
+        38.270258278937945,
+        37.24959308737601,
+        32.84326739973038,
+        36.587578471720356,
+        33.971266035991626,
+        31.43065539917776,
+        29.895943107604225,
+        32.28993716912017
+      ],
+      "raw_predicted_yield_percent_fold_mean": 34.02783730548681,
+      "fold_prediction_sd_percentage_points": 3.13542409973036
+    },
+    {
+      "step": 2,
+      "variant": "A_reactants_only",
+      "reaction_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O.ClCCCN1CCOCC1>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+      "condition_components": [],
+      "predictions_by_fold_percent": [
+        35.33550223416499,
+        24.52720891685088,
+        33.51547872861375,
+        31.667962618045827,
+        25.980820080531032,
+        34.591143005107135,
+        37.325719985478216,
+        35.24641820190013,
+        30.092705238903424,
+        31.28155352223569
+      ],
+      "raw_predicted_yield_percent_fold_mean": 31.956451253183104,
+      "fold_prediction_sd_percentage_points": 4.154744991790018
+    },
+    {
+      "step": 2,
+      "variant": "B_adopted_condition",
+      "reaction_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O.ClCCCN1CCOCC1.CN(C)C=O.O=C([O-])[O-].[K+].[K+].CCCC[N+](CCCC)(CCCC)CCCC.[I-]>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+      "condition_components": [
+        "CN(C)C=O",
+        "O=C([O-])[O-].[K+].[K+]",
+        "CCCC[N+](CCCC)(CCCC)CCCC.[I-]"
+      ],
+      "predictions_by_fold_percent": [
+        24.808694685663596,
+        16.647187953105618,
+        23.64910229514345,
+        25.338214333635936,
+        25.867880434068777,
+        26.046167418448952,
+        26.6831693042407,
+        24.79411205882399,
+        21.210522142278016,
+        21.513439733564585
+      ],
+      "raw_predicted_yield_percent_fold_mean": 23.65584903589736,
+      "fold_prediction_sd_percentage_points": 3.0716868078105266
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "generator": "experiment/render_route_structures.py",
+  "rdkit_version": "2026.03.6",
+  "source": "experiment/route_reactions.json",
+  "generated_images": [
+    {"file": "experiment/figures/gefitinib_route_mechanism.png", "description": "Two-step overview with highlighted leaving/entering atoms and formed bonds; researcher mechanism interpretation."},
+    {"file": "experiment/figures/reaction_step1_snar.png", "description": "Step 1 electrophile, aniline nucleophile, and product with C4-N bond highlighted."},
+    {"file": "experiment/figures/reaction_step2_williamson.png", "description": "Step 2 phenolic nucleophile, terminal alkyl chloride, and product with ether O-C bond highlighted."},
+    {"file": "experiment/figures/route_compound_structures.png", "description": "Gefitinib, terminal starting materials and step 1 intermediate structures."}
+  ],
+  "validation": "All drawn structures parsed from route SMILES using RDKit. Existing fig1_aizynth_html.png and fig1_retrosynthesis_tree.png were preserved; they have identical SHA-256 483B19D52A10CCF78937D184AF67CC88620DB6B7DC525893052B3D1D6CA17554.",
+  "limitations": "2D depictions are structure diagrams, not experimental observations or 3D transition states. Reaction types are researcher interpretations; AiZynthFinder output is the precursor route."
+}

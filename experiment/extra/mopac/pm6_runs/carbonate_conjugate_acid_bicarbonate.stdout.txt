@@ -1,0 +1,4 @@
+
+
+          MOPAC Job: "carbonate_conjugate_acid_bicarbonate.mop" ended normally on Nov 30, 2026, at 19:50.
+

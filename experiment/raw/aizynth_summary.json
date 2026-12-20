@@ -1,0 +1,76 @@
+{
+  "index": 0,
+  "target": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+  "search_time": 23.3554499149,
+  "first_solution_time": 13.8452277184,
+  "first_solution_iteration": 40,
+  "number_of_nodes": 641,
+  "max_transforms": 6,
+  "max_children": 39,
+  "number_of_routes": 181,
+  "number_of_solved_routes": 7,
+  "top_score": 0.9940398539,
+  "is_solved": true,
+  "number_of_steps": 2,
+  "number_of_precursors": 3,
+  "number_of_precursors_in_stock": 3,
+  "precursors_in_stock": "ClCCCN1CCOCC1, COc1cc2ncnc(Cl)c2cc1O, Nc1ccc(F)c(Cl)c1",
+  "precursors_not_in_stock": "",
+  "precursors_availability": "zinc;zinc;zinc",
+  "policy_used_counts": {
+    "uspto": 640
+  },
+  "profiling": {
+    "expansion_calls": 467,
+    "reactants_generations": 1737,
+    "iterations": 100
+  },
+  "stock_info": {
+    "ClCCCN1CCOCC1": [
+      "zinc"
+    ],
+    "COc1cc2ncnc(Cl)c2cc1O": [
+      "zinc"
+    ],
+    "Nc1ccc(F)c(Cl)c1": [
+      "zinc"
+    ],
+    "COc1cc2nc[nH]c(=O)c2cc1OC(C)=O": [
+      "zinc"
+    ],
+    "COc1cc2ncnc(Cl)c2cc1OC": [
+      "zinc"
+    ],
+    "C1COCCN1": [
+      "zinc"
+    ],
+    "ClCCCBr": [
+      "zinc"
+    ],
+    "BrCCCN1CCOCC1": [
+      "zinc"
+    ],
+    "CCOC(=O)CBr": [
+      "zinc"
+    ]
+  },
+  "software": "AiZynthFinder",
+  "version": "4.4.1",
+  "python": "3.10 (aizynth-course environment)",
+  "expansion_policy": "USPTO",
+  "filter_policy": "USPTO",
+  "stock": "ZINC",
+  "iterations": 100,
+  "selected_route_rank": 1,
+  "selected_route_score": 0.9940398539,
+  "model_inputs": {
+    "uspto_model.onnx": "bd0a3cb74cd7068de474c8fb789a00a66bc42c75636d66510ccac585ebe928f8",
+    "uspto_unique_templates.csv.gz": "a4f1945e90cfa195538320833d68aed38f14e2fcc2f8afb5d958bc920edcafbe",
+    "uspto_filter_model.onnx": "ad29aa32bdfcbe37065045546493806cf04899c55386c438905d83fb14bb6320",
+    "zinc_stock.hdf5": "99d39a6f807c3e815487500bafc2b4a9dc66a31af189e3b1776874fb0d4a188d"
+  },
+  "rdkit_version": "2023.09.6 (AiZynthFinder environment)",
+  "source_repository": "https://github.com/MolecularAI/aizynthfinder",
+  "source_repository_commit": "21ff546d5f22331b078390a2f12dc04defc3f39c",
+  "cli_arguments": "aizynthcli --config aizynth_config.yml --smiles gefitinib.smi --policy uspto --filter uspto --stocks zinc --output aizynth_routes_full.json (100 iterations from config defaults)"
+}

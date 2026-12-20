@@ -1,0 +1,8 @@
+﻿number,name,CAS,SMILES,mpbpwin_selected_mp_c,mpbpwin_adapted_stein_brown_bp_c,experimental_mp_c,experimental_bp_c,experimental_match
+1,4-chloro-7-methoxyquinazolin-6-ol,574745-97-4,COc1cc2ncnc(Cl)c2cc1O,132.27,345.46,,,False
+2,3-chloro-4-fluoroaniline,367-21-5,Nc1ccc(F)c(Cl)c1,29.67,211.61,45.5,227.5,True
+3,4-anilino-7-methoxyquinazolin-6-ol (intermediate),184475-71-6,COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O,188.6,448.63,,,False
+4,4-(3-chloropropyl)morpholine,7357-67-7,ClCCCN1CCOCC1,25.89,222.13,,,False
+5,Gefitinib (final product),184475-35-2,COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1,233.1,543.89,,,False
+6,Isopropanol (step 1 solvent),67-63-0,CC(O)C,-89.16,66.97,-89.5,82.3,True
+7,DMF (step 2 solvent),68-12-2,CN(C)C=O,-31.98,117.42,-60.4,153.0,True

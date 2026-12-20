@@ -1,0 +1,4 @@
+
+
+          MOPAC Job: "step2_electrophile_chloropropylmorpholine.mop" ended normally on Nov 30, 2026, at 19:50.
+

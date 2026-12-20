@@ -1,0 +1,5 @@
+
+
+          MOPAC Job: "gefitinib_o_alkyl.mop" ended normally on Dec 10, 2026, at 15:03.
+
+          Thu Dec 10 15:01:34 2026  Job: 'gefitinib_o_alkyl' started successfully

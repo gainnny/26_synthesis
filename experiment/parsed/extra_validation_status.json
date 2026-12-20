@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "parser": "local direct text parser for MPBPWIN BatchInput output; unstructured-client hi_res not used",
+  "api_key_in_project_dotenv": false,
+  "input_source": "experiment/extra/epi_suite/mpbp_batch_output.txt",
+  "outputs": [
+    "experiment/parsed/epi_suite_parsed.json",
+    "experiment/parsed/epi_suite_parsed.csv"
+  ],
+  "record_count": 7,
+  "validation": "All seven records matched batch_order.json sequence and RDKit-canonicalized output SMILES; Selected MP, Adapted Stein and Brown BP, and experimental MP/BP fields were compared directly against BATCH01.OUT. OCR was unnecessary because the supplied output is machine-readable text. No image or numeric value was fabricated.",
+  "local_ocr": "Not used; source was text output, not a screenshot.",
+  "experimental_database_matches": [2, 6, 7],
+  "notes": "Experimental MP/BP values were present in BATCH01.OUT only for 3-chloro-4-fluoroaniline, isopropanol, and DMF. Missing experimental values for the four other compounds are recorded as null/blank, not estimated."
+}

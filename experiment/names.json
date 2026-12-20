@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source_of_truth": "experiment/route_reactions.json; experiment/raw/aizynth_summary.json; experiment/condition_analysis.csv; experiment/yield_applicability.csv",
+  "compounds": [
+    {"name": "gefitinib", "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1", "role": "target"},
+    {"name": "4-chloro-7-methoxyquinazolin-6-ol", "smiles": "COc1cc2ncnc(Cl)c2cc1O", "role": "step 1 electrophile"},
+    {"name": "3-chloro-4-fluoroaniline", "smiles": "Nc1ccc(F)c(Cl)c1", "role": "step 1 nucleophile"},
+    {"name": "4-(3-chloro-4-fluoroanilino)-7-methoxyquinazolin-6-ol", "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O", "role": "step 1 product; step 2 phenolic substrate"},
+    {"name": "4-(3-chloropropyl)morpholine", "smiles": "ClCCCN1CCOCC1", "role": "step 2 electrophile"}
+  ],
+  "reaction_types": [
+    {"id": "step1", "name": "activated quinazoline C4 nucleophilic aromatic substitution (SNAr), addition-elimination", "formed_bond": "quinazoline C4-aniline N", "broken_bond": "quinazoline C4-Cl"},
+    {"id": "step2", "name": "phenolic O-alkylation (Williamson ether synthesis; primary alkyl chloride SN2)", "formed_bond": "phenolic O-terminal propyl C", "broken_bond": "terminal propyl C-Cl"}
+  ],
+  "naming_note": "Reaction labels are structure-based researcher interpretations of the AiZynthFinder route, not mechanism labels output by AiZynthFinder. Step 1 is not classified as Buchwald-Hartwig coupling."
+}

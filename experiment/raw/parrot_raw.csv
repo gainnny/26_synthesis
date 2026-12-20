@@ -1,0 +1,7 @@
+﻿"rxn_smiles","top-k","catalyst1","solvent1","solvent2","reagent1","reagent2","scores"
+"COc1cc2ncnc(Cl)c2cc1O.Nc1ccc(F)c(Cl)c1>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O","top-1","","CC(C)O","","","","-0.4903"
+"","top-2","","CCO","","","","-2.405"
+"","top-3","","CC(C)O","","Cl","","-2.5352"
+"COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O.ClCCCN1CCOCC1>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1","top-1","","CN(C)C=O","","O=C([O-])[O-].[K+].[K+]","","-0.6723"
+"","top-2","","CN(C)C=O","","Cl","O=C([O-])[O-].[K+].[K+]","-1.8656"
+"","top-3","","CN(C)C=O","","ClCCl","O=C([O-])[O-].[K+].[K+]","-2.3245"

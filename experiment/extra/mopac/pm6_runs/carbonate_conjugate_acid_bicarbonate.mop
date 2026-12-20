@@ -1,0 +1,8 @@
+PM6 PRECISE GNORM=0.1 AUX PKA CHARGE=-1
+bicarbonate (conjugate acid of carbonate)
+ETKDGv3 starting conformer; RDKit preoptimization then MOPAC PM6 Cartesian optimization
+O  -0.28419283 1 -2.25816521 1 -3.32160618 1
+C   0.66170144 1 -1.62571777 1 -2.79323614 1
+O   1.72912967 1 -1.17812521 1 -3.26832092 1
+O   0.42852606 1 -1.42887185 1 -1.50336309 1
+H  -0.42827594 1 -1.89826567 1 -1.56537744 1

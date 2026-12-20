@@ -1,0 +1,86 @@
+{
+  "source": "experiment/extra/epi_suite/mpbp_batch_output.txt",
+  "original_source": "C:\\EPISUITE41\\BATCH01.OUT",
+  "software": "MPBPWIN v1.43 BatchInput",
+  "record_count": 7,
+  "parsing": "direct text extraction; batch order cross-checked by RDKit canonical SMILES",
+  "records": [
+    {
+      "number": 1,
+      "name": "4-chloro-7-methoxyquinazolin-6-ol",
+      "CAS": "574745-97-4",
+      "SMILES": "COc1cc2ncnc(Cl)c2cc1O",
+      "mpbpwin_selected_mp_c": 132.27,
+      "mpbpwin_adapted_stein_brown_bp_c": 345.46,
+      "experimental_mp_c": null,
+      "experimental_bp_c": null,
+      "experimental_match": false
+    },
+    {
+      "number": 2,
+      "name": "3-chloro-4-fluoroaniline",
+      "CAS": "367-21-5",
+      "SMILES": "Nc1ccc(F)c(Cl)c1",
+      "mpbpwin_selected_mp_c": 29.67,
+      "mpbpwin_adapted_stein_brown_bp_c": 211.61,
+      "experimental_mp_c": 45.5,
+      "experimental_bp_c": 227.5,
+      "experimental_match": true
+    },
+    {
+      "number": 3,
+      "name": "4-anilino-7-methoxyquinazolin-6-ol (intermediate)",
+      "CAS": "184475-71-6",
+      "SMILES": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+      "mpbpwin_selected_mp_c": 188.6,
+      "mpbpwin_adapted_stein_brown_bp_c": 448.63,
+      "experimental_mp_c": null,
+      "experimental_bp_c": null,
+      "experimental_match": false
+    },
+    {
+      "number": 4,
+      "name": "4-(3-chloropropyl)morpholine",
+      "CAS": "7357-67-7",
+      "SMILES": "ClCCCN1CCOCC1",
+      "mpbpwin_selected_mp_c": 25.89,
+      "mpbpwin_adapted_stein_brown_bp_c": 222.13,
+      "experimental_mp_c": null,
+      "experimental_bp_c": null,
+      "experimental_match": false
+    },
+    {
+      "number": 5,
+      "name": "Gefitinib (final product)",
+      "CAS": "184475-35-2",
+      "SMILES": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+      "mpbpwin_selected_mp_c": 233.1,
+      "mpbpwin_adapted_stein_brown_bp_c": 543.89,
+      "experimental_mp_c": null,
+      "experimental_bp_c": null,
+      "experimental_match": false
+    },
+    {
+      "number": 6,
+      "name": "Isopropanol (step 1 solvent)",
+      "CAS": "67-63-0",
+      "SMILES": "CC(O)C",
+      "mpbpwin_selected_mp_c": -89.16,
+      "mpbpwin_adapted_stein_brown_bp_c": 66.97,
+      "experimental_mp_c": -89.5,
+      "experimental_bp_c": 82.3,
+      "experimental_match": true
+    },
+    {
+      "number": 7,
+      "name": "DMF (step 2 solvent)",
+      "CAS": "68-12-2",
+      "SMILES": "CN(C)C=O",
+      "mpbpwin_selected_mp_c": -31.98,
+      "mpbpwin_adapted_stein_brown_bp_c": 117.42,
+      "experimental_mp_c": -60.4,
+      "experimental_bp_c": 153.0,
+      "experimental_match": true
+    }
+  ]
+}

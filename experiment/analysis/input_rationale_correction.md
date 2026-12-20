@@ -1,0 +1,3 @@
+# Source-input rationale correction
+
+The preserved `data/input.json` describes the quinazoline-aniline C–N bond as being within Buchwald–Hartwig model applicability. This wording is misleading for the models actually used in this project: the Yield-BERT and DRFP+RF checkpoints are Buchwald–Hartwig-trained, but the route's C4 substitution is activated heteroaryl SNAr, so it is outside their reaction domain. No SNAr-trained yield model was executed here. The original input file is retained unchanged; use this correction together with `yield_applicability.csv` and `failures.md` when preparing later project materials.

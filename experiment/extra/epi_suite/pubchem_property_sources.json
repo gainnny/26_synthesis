@@ -1,0 +1,321 @@
+[
+  {
+    "query": "4-chloro-7-methoxyquinazolin-6-ol",
+    "cid": 23132475,
+    "cas_numbers": [
+      "574745-97-4"
+    ],
+    "iupac_name": "4-chloro-7-methoxyquinazolin-6-ol",
+    "canonical_smiles": "COC1=C(C=C2C(=C1)N=CN=C2Cl)O",
+    "melting_point_records": [],
+    "boiling_point_records": [],
+    "status": "found"
+  },
+  {
+    "query": "3-chloro-4-fluoroaniline",
+    "cid": 9708,
+    "cas_numbers": [
+      "367-21-5"
+    ],
+    "iupac_name": "3-chloro-4-fluoroaniline",
+    "canonical_smiles": "C1=CC(=C(C=C1N)Cl)F",
+    "melting_point_records": [],
+    "boiling_point_records": [],
+    "status": "found"
+  },
+  {
+    "query": "isopropanol",
+    "cid": 3776,
+    "cas_numbers": [
+      "67-63-0"
+    ],
+    "iupac_name": "propan-2-ol",
+    "canonical_smiles": "CC(C)O",
+    "melting_point_records": [
+      {
+        "value": "-127.3 °F (NTP, 1992)",
+        "reference": [
+          "National Toxicology Program, Institute of Environmental Health Sciences, National Institutes of Health (NTP). 1992. National Toxicology Program Chemical Repository Database. Research Triangle Park, North Carolina."
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "[-89.5]",
+        "reference": [
+          "PhysProp"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-87.9 °C",
+        "reference": [
+          "Haynes, W.M. (ed.) CRC Handbook of Chemistry and Physics.   91st ed. Boca Raton, FL: CRC Press Inc., 2010-2011, p. 3-442"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-90 °C",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-127 °F",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-87.9 °C",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-127 °F",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      }
+    ],
+    "boiling_point_records": [
+      {
+        "value": "180.5 °F at 760 mmHg (NTP, 1992)",
+        "reference": [
+          "National Toxicology Program, Institute of Environmental Health Sciences, National Institutes of Health (NTP). 1992. National Toxicology Program Chemical Repository Database. Research Triangle Park, North Carolina."
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "[82.3]",
+        "reference": [
+          "PhysProp"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "82.3 °C at 760 mm Hg",
+        "reference": [
+          "Haynes, W.M. (ed.) CRC Handbook of Chemistry and Physics.   91st ed. Boca Raton, FL: CRC Press Inc., 2010-2011, p. 3-442"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "83 °C",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "82.0-82.4 °C",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "181 °F",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "82.3 °C @760 [mm Hg]",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "181 °F",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "query": "4-(3-chloro-4-fluoroanilino)-7-methoxyquinazolin-6-ol",
+    "cid": 10471217,
+    "cas_numbers": [
+      "184475-71-6"
+    ],
+    "iupac_name": "4-(3-chloro-4-fluoroanilino)-7-methoxyquinazolin-6-ol",
+    "canonical_smiles": "COC1=C(C=C2C(=C1)N=CN=C2NC3=CC(=C(C=C3)F)Cl)O",
+    "melting_point_records": [],
+    "boiling_point_records": [],
+    "status": "found"
+  },
+  {
+    "query": "4-(3-chloropropyl)morpholine",
+    "cid": 95834,
+    "cas_numbers": [
+      "7357-67-7"
+    ],
+    "iupac_name": "4-(3-chloropropyl)morpholine",
+    "canonical_smiles": "C1COCCN1CCCCl",
+    "melting_point_records": [],
+    "boiling_point_records": [],
+    "status": "found"
+  },
+  {
+    "query": "N,N-dimethylformamide",
+    "cid": 6228,
+    "cas_numbers": [
+      "68-12-2"
+    ],
+    "iupac_name": "N,N-dimethylformamide",
+    "canonical_smiles": "CN(C)C=O",
+    "melting_point_records": [
+      {
+        "value": "-78 °F (NTP, 1992)",
+        "reference": [
+          "National Toxicology Program, Institute of Environmental Health Sciences, National Institutes of Health (NTP). 1992. National Toxicology Program Chemical Repository Database. Research Triangle Park, North Carolina."
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "[-60.4]",
+        "reference": [
+          "PhysProp"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-60.3 °C",
+        "reference": [
+          "Haynes, W.M. (ed.). CRC Handbook of Chemistry and Physics. 94th Edition. CRC Press LLC, Boca Raton: FL 2013-2014, p. 3-210"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-60.4 °C",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-61 °C",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-78 °F",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-60.48 °C",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "-78 °F",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      }
+    ],
+    "boiling_point_records": [
+      {
+        "value": "300 to 313 °F at 760 mmHg (NTP, 1992)",
+        "reference": [
+          "National Toxicology Program, Institute of Environmental Health Sciences, National Institutes of Health (NTP). 1992. National Toxicology Program Chemical Repository Database. Research Triangle Park, North Carolina."
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "[153]",
+        "reference": [
+          "PhysProp"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "152.8 °C",
+        "reference": [
+          "Haynes, W.M. (ed.). CRC Handbook of Chemistry and Physics. 94th Edition. CRC Press LLC, Boca Raton: FL 2013-2014, p. 3-210"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "BP: 76 °C at 39 mm Hg; 25 °C at 3.7 mm Hg",
+        "reference": [
+          "O'Neil, M.J. (ed.). The Merck Index - An Encyclopedia of Chemicals, Drugs, and Biologicals. Cambridge, UK:  Royal Society of Chemistry, 2013., p. 590"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "153 °C",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "307 °F",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "153 °C @760 [mm Hg]",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      },
+      {
+        "value": "307 °F",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "query": "potassium carbonate",
+    "cid": 11430,
+    "cas_numbers": [
+      "584-08-7"
+    ],
+    "iupac_name": "dipotassium;carbonate",
+    "canonical_smiles": "C(=O)([O-])[O-].[K+].[K+]",
+    "melting_point_records": [
+      {
+        "value": "899 °C",
+        "reference": [
+          "Haynes, W.M. (ed.) CRC Handbook of Chemistry and Physics.   91st ed. Boca Raton, FL: CRC Press Inc., 2010-2011, p. 4-82"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "891 °C",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      },
+      {
+        "value": "899 °C",
+        "reference": [],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.01%3A_Melting_Point"
+      }
+    ],
+    "boiling_point_records": [
+      {
+        "value": "Decomposes",
+        "reference": [
+          "Haynes, W.M. (ed.) CRC Handbook of Chemistry and Physics.   91st ed. Boca Raton, FL: CRC Press Inc., 2010-2011, p. 4-82"
+        ],
+        "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point"
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "query": "tetrabutylammonium iodide",
+    "cid": 67553,
+    "cas_numbers": [
+      "311-28-4"
+    ],
+    "iupac_name": "tetrabutylazanium iodide",
+    "canonical_smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+    "melting_point_records": [],
+    "boiling_point_records": [],
+    "status": "found"
+  },
+  {
+    "query": "gefitinib",
+    "cid": 123631,
+    "cas_numbers": [
+      "184475-35-2"
+    ],
+    "iupac_name": "N-(3-chloro-4-fluorophenyl)-7-methoxy-6-(3-morpholin-4-ylpropoxy)quinazolin-4-amine",
+    "canonical_smiles": "COC1=C(C=C2C(=C1)N=CN=C2NC3=CC(=C(C=C3)F)Cl)OCCCN4CCOCC4",
+    "melting_point_records": [],
+    "boiling_point_records": [],
+    "status": "found"
+  }
+]

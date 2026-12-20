@@ -1,0 +1,10 @@
+# harness=pi
+# started_utc=2026-12-10T05:20:43.513216+00:00
+# command=['pi', '-p'] + <shared prompt>
+# timeout_seconds=60
+
+#< CLIXML
+{"error":{"message":"{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-4-argon is no longer available to new users. Please update your code to use models/gemini-4-carbon for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n","code":404,"status":"Not Found"}}
+<Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>
+# status=failed_exit; exit_code=1
+# finished_utc=2026-12-10T05:21:00.373836+00:00

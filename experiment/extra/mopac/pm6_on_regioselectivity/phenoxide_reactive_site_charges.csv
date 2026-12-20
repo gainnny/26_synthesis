@@ -1,0 +1,4 @@
+﻿site,element,atom_index_rdkit_0based,atom_index_mopac_1based,mulliken_charge_e,source_output
+phenolic O,O,21,22,-0.689547,experiment\extra\mopac\pm6_on_regioselectivity\phenoxide.out
+quinazoline N1,N,5,6,-0.367476,experiment\extra\mopac\pm6_on_regioselectivity\phenoxide.out
+quinazoline N3,N,7,8,-0.461311,experiment\extra\mopac\pm6_on_regioselectivity\phenoxide.out

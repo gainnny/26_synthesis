@@ -1,0 +1,14 @@
+[
+  {
+    "details": {
+      "source": "offline replay fixture"
+    },
+    "feasibility_category": "acceptable",
+    "key_steps": [
+      "Central carbon-carbon disconnection"
+    ],
+    "risks": [],
+    "status": "ok",
+    "summary": "The simulated one-step route is suitable for demonstrating the workflow."
+  }
+]

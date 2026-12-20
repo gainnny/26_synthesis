@@ -1,0 +1,44 @@
+[
+  {
+    "number": 1,
+    "name": "4-chloro-7-methoxyquinazolin-6-ol",
+    "CAS": "574745-97-4",
+    "SMILES": "COc1cc2ncnc(Cl)c2cc1O"
+  },
+  {
+    "number": 2,
+    "name": "3-chloro-4-fluoroaniline",
+    "CAS": "367-21-5",
+    "SMILES": "Nc1ccc(F)c(Cl)c1"
+  },
+  {
+    "number": 3,
+    "name": "4-anilino-7-methoxyquinazolin-6-ol (intermediate)",
+    "CAS": "184475-71-6",
+    "SMILES": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O"
+  },
+  {
+    "number": 4,
+    "name": "4-(3-chloropropyl)morpholine",
+    "CAS": "7357-67-7",
+    "SMILES": "ClCCCN1CCOCC1"
+  },
+  {
+    "number": 5,
+    "name": "Gefitinib (final product)",
+    "CAS": "184475-35-2",
+    "SMILES": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+  },
+  {
+    "number": 6,
+    "name": "Isopropanol (step 1 solvent)",
+    "CAS": "67-63-0",
+    "SMILES": "CC(O)C"
+  },
+  {
+    "number": 7,
+    "name": "DMF (step 2 solvent)",
+    "CAS": "68-12-2",
+    "SMILES": "CN(C)C=O"
+  }
+]

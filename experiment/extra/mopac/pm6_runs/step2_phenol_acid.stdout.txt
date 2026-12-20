@@ -1,0 +1,4 @@
+
+
+          MOPAC Job: "step2_phenol_acid.mop" ended normally on Nov 30, 2026, at 19:50.
+

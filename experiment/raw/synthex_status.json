@@ -1,0 +1,94 @@
+{
+  "tool": "SynthEx",
+  "check_date": "2026-12-10",
+  "repository": "https://github.com/schwallergroup/synthex",
+  "branch": "submission",
+  "commit": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+  "package_version": "0.1.0",
+  "source_directory": "experiment/tools/synthex",
+  "environment": {
+    "python": "3.11.18",
+    "uv": "0.13.6",
+    "rdkit": "2023.9.6",
+    "google_genai": "1.75.0",
+    "dependency_lock_sha256": "73279d5062067ab4c36eeb665882128fac1351a0a43bba3b3accfc53c5d4fc3f"
+  },
+  "local_windows_patch": {
+    "file": "experiment/tools/synthex/src/synthex/artifacts.py",
+    "reason": "Upstream Path.write_text output did not preserve the exact bytes used for checkpoint SHA-256 on Windows, causing the offline demo to fail checkpoint verification.",
+    "change": "write_checkpoint now writes the already-hashed UTF-8 content as bytes.",
+    "base_commit_unchanged": true,
+    "working_tree_dirty": true,
+    "diff_sha256": "64d5a7913e5c27831641d8c56a31ba7f8d3eb6fc7f303f88a664f6fbd239a81d"
+  },
+  "installation": {
+    "core_command": "uv sync --python 3.11 --frozen",
+    "live_extra_command": "uv sync --python 3.11 --frozen --extra live",
+    "logs": [
+      "experiment/raw/synthex_raw/uv_sync.log",
+      "experiment/raw/synthex_raw/uv_sync_windows_patch.log",
+      "experiment/raw/synthex_raw/uv_sync_live.log"
+    ]
+  },
+  "offline_demo": {
+    "status": "passed_after_local_windows_patch",
+    "command": "uv run python demo/run_demo.py --output C:\\Users\\user\\Desktop\\20251272_synthesis\\experiment\\raw\\synthex_raw\\offline-demo-windows-fix",
+    "input": {
+      "target_id": "nature-demo",
+      "smiles": "CCCC",
+      "nature": "repository-supplied deterministic simulated replay"
+    },
+    "stages": ["strategies", "routes", "reviewed_routes", "analyses", "stitched_routes"],
+    "replayed_llm_calls": 5,
+    "log": "experiment/raw/synthex_raw/offline_demo_windows_fix.log",
+    "output_directory": "experiment/raw/synthex_raw/offline-demo-windows-fix",
+    "interpretation": "Offline infrastructure demonstration only; not a Gefitinib prediction."
+  },
+  "offline_format_validations": [
+    {
+      "command": "uv run synthex reaction validate examples/reactionjson/bond-break.json",
+      "status": "passed",
+      "log": "experiment/raw/synthex_raw/reactionjson_example_validate.log"
+    },
+    {
+      "command": "uv run synthex route validate examples/routejson/two-step-route.json",
+      "status": "passed",
+      "log": "experiment/raw/synthex_raw/routejson_example_validate.log"
+    }
+  ],
+  "gefitinib_live_execution": {
+    "target_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+    "api_credential": "GEMINI_API_KEY inherited from process environment; value not recorded",
+    "config": "experiment/raw/synthex_raw/gefitinib-live.yml",
+    "config_validation": "passed",
+    "shared_settings": {
+      "strategy_count": 1,
+      "route_step_limit": 8,
+      "edit_iteration_limit": 1,
+      "completion_enabled": false,
+      "completion_reason": "SYNTHEX_AIZYNTHFINDER_CONFIG and SYNTHEX_ASSET_MANIFEST were not configured"
+    },
+    "attempts": [
+      {
+        "command": "uv run synthex plan 'COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1' --target-id gefitinib-synthex --config C:\\Users\\user\\Desktop\\20251272_synthesis\\experiment\\raw\\synthex_raw\\gefitinib-live.yml --output C:\\Users\\user\\Desktop\\20251272_synthesis\\experiment\\raw\\synthex_raw\\gefitinib-live-run --strategy-count 1 --route-steps 8 --edit-rounds 1 --model gemini-3.1-pro-preview",
+        "model": "gemini-3.1-pro-preview",
+        "status": "failed_at_strategies",
+        "provider_error": "429 RESOURCE_EXHAUSTED; free-tier requests and input-token quota were reported as zero/exceeded for gemini-3.1-pro",
+        "completed_stages": [],
+        "log": "experiment/raw/synthex_raw/gefitinib_live_plan.log",
+        "manifest": "experiment/raw/synthex_raw/gefitinib-live-run/manifest.json"
+      },
+      {
+        "command": "uv run synthex plan 'COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1' --target-id gefitinib-synthex-flash --config C:\\Users\\user\\Desktop\\20251272_synthesis\\experiment\\raw\\synthex_raw\\gefitinib-live.yml --output C:\\Users\\user\\Desktop\\20251272_synthesis\\experiment\\raw\\synthex_raw\\gefitinib-flash-run --strategy-count 1 --route-steps 8 --edit-rounds 1 --model gemini-3.7-flash",
+        "model": "gemini-3.7-flash",
+        "status": "failed_at_strategies",
+        "provider_error": "503 UNAVAILABLE; model reported high demand",
+        "completed_stages": [],
+        "log": "experiment/raw/synthex_raw/gefitinib_flash_plan.log",
+        "manifest": "experiment/raw/synthex_raw/gefitinib-flash-run/manifest.json"
+      }
+    ],
+    "prediction_status": "No SynthEx Gefitinib strategy/route was generated. Failed run manifests contain no completed stages or route artifacts. Do not attribute another planner's route or the replay demo to SynthEx."
+  },
+  "prior_record_reconciliation": "The 2026-11-30 statement that public executable code was unavailable was accurate at that check date but is superseded by the submission branch available at the commit above."
+}

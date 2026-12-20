@@ -1,0 +1,180 @@
+{
+  "model": "DRFP binary fingerprints + RandomForestRegressor",
+  "dataset": "AstraZeneca ELN Buchwald-Hartwig 10-fold benchmark",
+  "input_format": "reactant components . solvent . base >> product; 2048-bit DRFP, radius=3, rings=True, include_hydrogens=True",
+  "selected_condition_basis": [
+    "step 1: consensus isopropanol",
+    "step 2: consensus DMF + K2CO3; no TBAI"
+  ],
+  "route_step_results": [
+    {
+      "step": 1,
+      "reaction_class": "quinazoline C4 SNAr amination",
+      "reaction_smiles": "COc1cc2ncnc(Cl)c2cc1O.Nc1ccc(F)c(Cl)c1.CC(C)O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+      "diagnostic_raw_prediction_percent": 34.02783730548681,
+      "predictions_by_fold_percent": [
+        37.42334148662932,
+        30.31653261858036,
+        38.270258278937945,
+        37.24959308737601,
+        32.84326739973038,
+        36.58757847172036,
+        33.971266035991626,
+        31.43065539917776,
+        29.895943107604225,
+        32.28993716912017
+      ],
+      "prediction_fold_std_percentage_points": 3.135424099730361
+    },
+    {
+      "step": 2,
+      "reaction_class": "phenolic O-alkylation (Williamson SN2)",
+      "reaction_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O.ClCCCN1CCOCC1.CN(C)C=O.O=C([O-])[O-].[K+].[K+]>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+      "diagnostic_raw_prediction_percent": 27.534237316551213,
+      "predictions_by_fold_percent": [
+        31.566929852754352,
+        16.88872072259415,
+        30.21099076609875,
+        33.11557471715011,
+        25.999467300167545,
+        30.91197065650923,
+        28.8618649701426,
+        25.582851996557224,
+        24.17644335017375,
+        28.027558833364424
+      ],
+      "prediction_fold_std_percentage_points": 4.69939968583538
+    }
+  ],
+  "held_out_test_metrics": {
+    "folds": [
+      {
+        "fold": 1,
+        "n_train_plus_valid": 577,
+        "n_test": 225,
+        "mae_percentage_points": 20.834713498857433,
+        "r2": 0.22956670636172172,
+        "test_yield_mean": 33.811336517333984
+      },
+      {
+        "fold": 2,
+        "n_train_plus_valid": 577,
+        "n_test": 225,
+        "mae_percentage_points": 21.78647460867451,
+        "r2": 0.22060853215373566,
+        "test_yield_mean": 40.63800048828125
+      },
+      {
+        "fold": 3,
+        "n_train_plus_valid": 577,
+        "n_test": 225,
+        "mae_percentage_points": 20.83026925700215,
+        "r2": 0.16606016859033845,
+        "test_yield_mean": 38.52915954589844
+      },
+      {
+        "fold": 4,
+        "n_train_plus_valid": 577,
+        "n_test": 225,
+        "mae_percentage_points": 20.335981868925092,
+        "r2": 0.28906307829567324,
+        "test_yield_mean": 39.13271713256836
+      },
+      {
+        "fold": 5,
+        "n_train_plus_valid": 577,
+        "n_test": 225,
+        "mae_percentage_points": 20.99100229986248,
+        "r2": 0.2086320260017107,
+        "test_yield_mean": 37.76417541503906
+      },
+      {
+        "fold": 6,
+        "n_train_plus_valid": 577,
+        "n_test": 225,
+        "mae_percentage_points": 21.08516373060183,
+        "r2": 0.21908980560896418,
+        "test_yield_mean": 36.96168899536133
+      },
+      {
+        "fold": 7,
+        "n_train_plus_valid": 577,
+        "n_test": 225,
+        "mae_percentage_points": 19.409123005302074,
+        "r2": 0.25404061642057985,
+        "test_yield_mean": 37.968666076660156
+      },
+      {
+        "fold": 8,
+        "n_train_plus_valid": 577,
+        "n_test": 225,
+        "mae_percentage_points": 20.185383062638323,
+        "r2": 0.2892392309804843,
+        "test_yield_mean": 37.55048751831055
+      },
+      {
+        "fold": 9,
+        "n_train_plus_valid": 577,
+        "n_test": 225,
+        "mae_percentage_points": 21.158135078250943,
+        "r2": 0.24520291856017762,
+        "test_yield_mean": 38.17204284667969
+      },
+      {
+        "fold": 10,
+        "n_train_plus_valid": 577,
+        "n_test": 225,
+        "mae_percentage_points": 21.164727671924577,
+        "r2": 0.2168425961545256,
+        "test_yield_mean": 38.137107849121094
+      }
+    ],
+    "n_folds": 10,
+    "mean_fold_mae_percentage_points": 20.77809740820394,
+    "std_fold_mae_percentage_points": 0.6563492493407032,
+    "mean_fold_r2": 0.2338345679127911,
+    "std_fold_r2": 0.03739459846250193,
+    "mean_fold_mae_fraction_of_100": 0.2077809740820394,
+    "tree_prediction_std_on_targets_by_fold_percentage_points": [
+      [
+        28.303637722180248,
+        29.222953446796343,
+        29.206008356293935,
+        28.054420025098572,
+        29.386182759503583,
+        28.900766263477568,
+        28.852459219289752,
+        29.544767144655186,
+        27.538789692502647,
+        27.081372283391197
+      ],
+      [
+        28.779659587316107,
+        25.260928743397397,
+        30.61971076506384,
+        32.51523385114837,
+        30.638480293707268,
+        31.439389252467706,
+        30.15089005756546,
+        28.495729701884425,
+        29.98512762787422,
+        28.42004675921086
+      ]
+    ],
+    "mean_tree_prediction_std_on_targets_percentage_points": [
+      28.609135691318905,
+      29.630519663963565
+    ],
+    "interpretation": "Tree spread is ensemble dispersion, not calibrated predictive uncertainty; it is reported per fold and averaged across folds. Cross-validation fold spread is reported separately."
+  },
+  "rf_settings": {
+    "n_estimators": 1000,
+    "random_state": 42,
+    "train_plus_validation": true
+  },
+  "software": {
+    "scikit_learn": "0.23.1",
+    "numpy": "1.21.5"
+  },
+  "warning": "Target predictions are diagnostic raw outputs only; both reactions are outside the AZ Buchwald-Hartwig training reaction class. No route-wide yield was computed."
+}

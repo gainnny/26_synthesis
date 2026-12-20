@@ -1,0 +1,8 @@
+Exploratory Pilot yield cleaning log
+Rules: keep 0 < yield_pct <= 100; require both source yields; remove abs(text_mined_yield_pct - calculated_yield_pct) > 5 percentage points.
+
+Removal flags are counted independently; overlaps are shown explicitly.
+
+step=SNAr, input_file=step1_snar_raw.csv, output_file=step1_snar_clean.csv, before_n=150, yield_out_of_range_n=3, text_calculated_delta_gt_5pp_n=5, text_or_calculated_yield_missing_n=0, overlap_yield_and_delta_n=1, overlap_yield_and_missing_n=0, overlap_delta_and_missing_n=0, removed_total_n=7, after_n=143
+
+step=SN2, input_file=step2_sn2_raw.csv, output_file=step2_sn2_clean.csv, before_n=150, yield_out_of_range_n=3, text_calculated_delta_gt_5pp_n=4, text_or_calculated_yield_missing_n=0, overlap_yield_and_delta_n=0, overlap_yield_and_missing_n=0, overlap_delta_and_missing_n=0, removed_total_n=7, after_n=143

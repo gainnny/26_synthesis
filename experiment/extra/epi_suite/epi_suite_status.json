@@ -1,0 +1,20 @@
+{
+  "software": "MPBPWIN v1.43 (EPA EPI Suite 4.11)",
+  "install_directory": "C:\\EPISUITE41",
+  "batch_execution_status": "completed; 7 structures parsed in batch order",
+  "original_output": "C:\\EPISUITE41\\BATCH01.OUT",
+  "project_copy": "experiment/extra/epi_suite/mpbp_batch_output.txt",
+  "original_preserved": true,
+  "source_sha256": "4D6ADAF6D7C399013B37EC31878FC70ADFAF0D86E24F91FBDA7DFA34D56DE654",
+  "parsed_outputs": [
+    "experiment/parsed/epi_suite_parsed.json",
+    "experiment/parsed/epi_suite_parsed.csv"
+  ],
+  "comparison_table": "experiment/extra/epi_suite/mp_bp_comparison.csv",
+  "reaction_temperatures_C": {
+    "step1": 50.60482667684556,
+    "step2": 87.09268375039102
+  },
+  "phase_assessment_summary": "Step 1 quinazolinol substrate and step 2 phenolic intermediate are solid at their predicted temperatures and need the liquid reaction medium for mixing; 3-chloro-4-fluoroaniline, isopropanol, chloropropylmorpholine, and DMF are above their MP. Both reaction temperatures are below the corresponding output experimental BP where present and below MPBPWIN BP estimates; no vaporization-threshold trigger was found. Carbonate and TBAI were not part of this seven-structure batch and retain their separately sourced solid-state assessment.",
+  "limitations": "MPBPWIN values are group-contribution estimates. The output has no experimental database match for the high-molecular-weight quinazoline compounds; supplier-reported external values are kept separate. Group-contribution estimates for high-MW heterocycles may differ materially from measured behavior."
+}

@@ -1,0 +1,5 @@
+
+
+          MOPAC Job: "quinazoline_n3_alkyl_zwitterion.mop" ended normally on Dec 10, 2026, at 15:07.
+
+          Thu Dec 10 15:06:31 2026  Job: 'quinazoline_n3_alkyl_zwitterion' started successfully

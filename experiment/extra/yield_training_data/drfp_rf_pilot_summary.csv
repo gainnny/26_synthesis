@@ -1,0 +1,3 @@
+﻿Step,Reaction_Class,Raw_Candidates_N,Cleaned_N,Train_N,Evaluation_N,Unique_Product_Scaffolds,Split,DRFP_Bits,Random_Forest_MAE_pct_points,Random_Forest_R2,Mean_Baseline_MAE_pct_points
+Step 1,Activated aza-heteroaryl SNAr amination,150,143,114,29,132,Product Bemis-Murcko scaffold group holdout; approximately 80:20,2048,24.2842,-0.1101,23.8762
+Step 2,Williamson phenolic O-alkylation (SN2),150,143,114,29,92,Product Bemis-Murcko scaffold group holdout; approximately 80:20,2048,18.0961,0.1353,21.9703

@@ -1,0 +1,136 @@
+{
+  "models": [
+    {
+      "name": "AiZynthFinder",
+      "official_repository_url": "https://github.com/MolecularAI/aizynthfinder",
+      "version": "4.4.1",
+      "execution_status": "success_real_route_search",
+      "source_record": "experiment/raw/aizynth_summary.json",
+      "source_repository_commit": "21ff546d5f22331b078390a2f12dc04defc3f39c",
+      "environment": "aizynth-course; Python 3.10; RDKit 2023.09.6",
+      "search": "USPTO expansion/filter; ZINC stock; 100 MCTS iterations; selected solved route has 2 steps",
+      "selected_route_score": 0.9940398539,
+      "raw_output_sha256": "c4eb38170f66b2a2297acbe58f9ab4c015b054de32d7004401b433ce3e057272"
+    },
+    {
+      "name": "SynthEx",
+      "official_repository_url": "https://github.com/schwallergroup/synthex",
+      "version": "0.1.0; submission branch commit e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+      "execution_status": "earlier live attempts failed; later Gefitinib route search succeeded in a separate synthex-code checkout",
+      "branch": "submission",
+      "local_source": "experiment/tools/synthex",
+      "runtime": "Python 3.11.18; uv 0.13.6; RDKit 2023.9.6; google-genai 1.75.0",
+      "dependency_lock_sha256": "73279d5062067ab4c36eeb665882128fac1351a0a43bba3b3accfc53c5d4fc3f",
+      "local_windows_compatibility_patch": {
+        "file": "experiment/tools/synthex/src/synthex/artifacts.py",
+        "change": "Write checkpoint JSON as UTF-8 bytes so the digest matches bytes on Windows; upstream text-mode newline handling caused a digest mismatch.",
+        "diff_sha256": "64d5a7913e5c27831641d8c56a31ba7f8d3eb6fc7f303f88a664f6fbd239a81d"
+      },
+      "offline_demo": {
+        "execution_status": "success",
+        "command": "uv run python demo/run_demo.py --output experiment/raw/synthex_raw/offline-demo-windows-fix",
+        "input": "demo/input.json; target nature-demo; SMILES CCCC",
+        "note": "Deterministic replay demo passed; this is not a Gefitinib prediction."
+      },
+      "gefitinib_live_attempts": [
+        {
+          "model": "gemini-3.1-pro-preview",
+          "execution_status": "failed_at_strategies",
+          "provider_error": "429 RESOURCE_EXHAUSTED; free-tier request and input-token quota is 0/exceeded for gemini-3.1-pro",
+          "completed_stages": [],
+          "raw_log": "experiment/raw/synthex_raw/gefitinib_live_plan.log",
+          "run_manifest": "experiment/raw/synthex_raw/gefitinib-live-run/manifest.json"
+        },
+        {
+          "model": "gemini-3.7-flash",
+          "execution_status": "failed_at_strategies",
+          "provider_error": "503 UNAVAILABLE; model experiencing high demand",
+          "completed_stages": [],
+          "raw_log": "experiment/raw/synthex_raw/gefitinib_flash_plan.log",
+          "run_manifest": "experiment/raw/synthex_raw/gefitinib-flash-run/manifest.json"
+        }
+      ],
+      "leaf_completion": "disabled because SYNTHEX_AIZYNTHFINDER_CONFIG and SYNTHEX_ASSET_MANIFEST are not configured",
+      "prediction_status": "No SynthEx Gefitinib strategy or route was generated; do not attribute AiZynthFinder or patent routes to SynthEx.",
+      "latest_successful_run": {
+        "source_repository_url": "https://github.com/schwallergroup/synthex-code",
+        "source_directory": "experiment/tools/synthex-code",
+        "run_directory": "experiment/tools/synthex-code/runs/gefitinib-3.5-flash-guided-20261217",
+        "model": "gemini-3.5-flash",
+        "execution_status": "success; Docker/Snakemake search completed with exit code 0",
+        "outputs": [
+          "experiment/tools/synthex-code/runs/gefitinib-3.5-flash-guided-20261217/output/gefitinib/strategy_tree.json",
+          "experiment/tools/synthex-code/runs/gefitinib-3.5-flash-guided-20261217/output/gefitinib/work/routes.llm_guided.json"
+        ],
+        "route": "two retrosynthetic disconnections: phenolic O-propyl ether; then quinazoline C4-N(anilino)",
+        "stock_status": "terminal precursors marked in_stock=false; stock status not checked",
+        "log": "experiment/tools/synthex-code/runs/gefitinib-3.5-flash-guided-20261217/stdout_stderr.log",
+        "command_record": "experiment/tools/synthex-code/runs/gefitinib-3.5-flash-guided-20261217/command.txt"
+      }
+    },
+    {
+      "name": "ASKCOS v2 (context_recommender)",
+      "official_repository_url": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+      "version": "local source commit d3422bf7681d6dd62abec214ac2ddbb319d6031f; official v2 model archive restored; Docker image context-recommender:1.0-cpu",
+      "execution_status": "success_real_inference",
+      "local_source": "C:\\Users\\user\\chemistry-ml\\context_recommender",
+      "model_archive_sha256": "128FA5EF4A03F7BAE971C1B72BE563DFE3C8B7F0636C46A873D7B1D6431E82BC",
+      "docker_image_id": "sha256:76c3e21242e7109922350181d2498b4dc2830a51b60abcf221ed51312431fa7d",
+      "inference": "/api/v2/condition/FP; n_conditions=3 per reaction; two-step inference succeeded",
+      "raw_output_sha256": "3DCFF3CF037CE82405F3AC4F3F4329E3180D305E9BB260D823E1B2077785AEF8",
+      "local_model_asset_dirs": [
+        "stage0",
+        "stage1",
+        "stage2",
+        "stage3"
+      ],
+      "missing_required_dirs": [],
+      "environment": "Docker Desktop Linux engine running; context_recommender container active on host port 9901; base Conda is not used for model inference"
+    },
+    {
+      "name": "Parrot",
+      "official_repository_url": "https://github.com/wangxr0526/Parrot",
+      "version": "official wangxr0526/Parrot source tree; USPTO checkpoint Parrot_train_in_USPTO_Condition_enhance; config configs/config_inference_use_uspto.yaml; use_temperature=false",
+      "execution_status": "success_real_inference",
+      "local_source": "C:\\Users\\user\\chemistry-ml\\Parrot (not a git checkout)",
+      "local_checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance/pytorch_model.bin",
+      "environment": "parrot-py37: torch, transformers, rdkit, pandas, yaml present",
+      "checkpoint_sha256": "F226FCEA2F9BBB510E9A2053991F50374FD3A2427391BDC0B4C7E0B59974F816",
+      "inference": "inference.py; CPU; two reaction SMILES; top 3 per reaction saved in raw/parrot_raw.csv",
+      "raw_output_sha256": "E4FBA708E850FEF4795256CE80F92A82F5F0566F230422DF0C7613DCFC7DA40A"
+    },
+    {
+      "name": "Yield-BERT (rxn_yields)",
+      "official_repository_url": "https://github.com/rxn4chemistry/rxn_yields",
+      "version": "local rxn_yields commit d9e6b87ce1b881978490d68bfc00021e3b48127a; rxnfp 0.0.7; simpletransformers 0.34.4; torch 1.5.1+cpu; transformers 2.11.0; scikit-learn 0.23.1",
+      "execution_status": "success_real_inference_plus_1188_row_in_domain_holdout_control",
+      "checkpoint": "C:\\Users\\user\\chemistry-ml\\rxn_yields_models\\buchwald_hartwig_fullcv01",
+      "checkpoint_sha256": "3e03bdaaff4b50c38bcdba966447562ebc6db71e747391afaeaa1f58320b4210",
+      "training_data": "C:\\Users\\user\\chemistry-ml\\rxn_yields_models\\Dreher_and_Doyle_input_data.xlsx",
+      "training_data_sha256": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+      "split": "FullCV_01; first 2767 rows used for training mean/std; held-out rows 2767-3954 (n=1188)",
+      "raw_output_sha256": "fe9da477ff201576b7c30838be4b82f3e48303be368b2b0fa0980ac70acd570d",
+      "in_domain_control_mae_percentage_points": 4.2271864095112575,
+      "in_domain_control_r2": 0.9485352374227759
+    },
+    {
+      "name": "DRFP + Random Forest",
+      "official_repository_url": "https://github.com/reymond-group/drfp",
+      "version": "DRFP source commit f3b713446a3c869d56d1f40ae4884e5ade796c83; scikit-learn 0.23.1; NumPy 1.21.5 evaluation runtime",
+      "execution_status": "success_real_10_fold_AZ_ELN_RF_evaluation_plus_target_inference",
+      "dataset_path": "C:\\Users\\user\\chemistry-ml\\drfp_src\\drfp-main\\data\\az\\az-2048-3-true.pkl.gz",
+      "dataset_sha256": "478A89E504DABE78CC4BC862A1EFDDB38B47D9BC51FB2F0B5AD342BA02552E50",
+      "settings": {
+        "n_estimators": 1000,
+        "random_state": 42,
+        "train_plus_validation": true
+      },
+      "fingerprint_settings": "reactant components . solvent . base >> product; 2048-bit DRFP, radius=3, rings=True, include_hydrogens=True",
+      "raw_output_sha256": "e4eb839cc5d4a59dd9166b2a98524873198f3ffc782fa9c4a0ab09545d0a51a5",
+      "mean_fold_mae_percentage_points": 20.77809740820394,
+      "std_fold_mae_percentage_points": 0.6563492493407032,
+      "mean_fold_r2": 0.2338345679127911,
+      "std_fold_r2": 0.03739459846250193
+    }
+  ]
+}

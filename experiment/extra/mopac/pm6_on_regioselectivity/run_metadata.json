@@ -1,0 +1,22 @@
+{
+  "task": "PM6 phenoxide O/N1/N3 alkylation regioisomer descriptors",
+  "recorded_at_utc": "2026-12-10T06:10:57.173050+00:00",
+  "execution_command": "python experiment/extra/mopac/analyze_on_alkylation.py",
+  "calculation_script": "experiment/extra/mopac/analyze_on_alkylation.py",
+  "calculation_script_sha256": "8a8f571f2e2c93a428380e4ecafe62618f64d11091c87fdd4710202daf1f3e63",
+  "mopac_executable": "C:\\Users\\user\\miniconda3\\envs\\mopac-env\\Library\\bin\\mopac.exe",
+  "mopac_executable_sha256": "c3fcd8ce5446a75edecf033f93162f9f8c8c1a9b256187cfa27a3a7efb7b2177",
+  "mopac_version_verified_in_each_output": "23.2.5",
+  "method": "PM6 PRECISE GNORM=0.1; five ETKDGv3 conformers, lowest MMFF/UFF preoptimization energy, then MOPAC geometry optimization",
+  "python": "3.13.12",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rdkit": "2026.03.6",
+  "result_json": "experiment/extra/mopac/pm6_on_regioselectivity/on_alkylation_pm6_results.json",
+  "raw_outputs": [
+    "experiment/extra/mopac/pm6_on_regioselectivity/phenoxide.out",
+    "experiment/extra/mopac/pm6_on_regioselectivity/gefitinib_o_alkyl.out",
+    "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n1_alkyl_zwitterion.out",
+    "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n3_alkyl_zwitterion.out"
+  ],
+  "interpretation": "Mulliken partial charges and gas-phase heats of formation; no solution selectivity, activation barrier, or product ratio inferred."
+}

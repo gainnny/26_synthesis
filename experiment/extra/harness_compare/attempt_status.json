@@ -1,0 +1,45 @@
+{
+  "shared_prompt": "Read data/input.json, experiment/route_reactions.json, and experiment/raw/aizynth_summary.json. In your response only, summarize the selected Gefitinib route in two forward steps, name the structure-based reaction type and bond changes for each step, and state whether the project has an applicable experimental yield prediction. Do not change or create any files. Distinguish model route output from researcher mechanism interpretation; do not call step 1 Buchwald-Hartwig.",
+  "results": [
+    {
+      "harness": "opencode",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json"
+      ],
+      "timeout_seconds": 60,
+      "status": "timeout_60s",
+      "exit_code": null,
+      "log": "opencode_attempt.log",
+      "started_utc": "2026-12-10T05:19:42.905173+00:00",
+      "detail": "Exceeded the 60-second non-interactive limit; process tree terminated."
+    },
+    {
+      "harness": "pi",
+      "command": [
+        "pi",
+        "-p"
+      ],
+      "timeout_seconds": 60,
+      "status": "failed_exit",
+      "exit_code": 1,
+      "log": "pi_attempt.log",
+      "started_utc": "2026-12-10T05:20:43.513216+00:00",
+      "detail": "exit_code=1"
+    },
+    {
+      "harness": "feynman",
+      "command": [
+        "feynman"
+      ],
+      "timeout_seconds": 60,
+      "status": "failed_exit",
+      "exit_code": 1,
+      "log": "feynman_attempt.log",
+      "started_utc": "2026-12-10T05:21:00.374665+00:00",
+      "detail": "exit_code=1"
+    }
+  ]
+}

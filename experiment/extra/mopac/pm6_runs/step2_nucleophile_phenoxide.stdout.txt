@@ -1,0 +1,4 @@
+
+
+          MOPAC Job: "step2_nucleophile_phenoxide.mop" ended normally on Nov 30, 2026, at 19:50.
+

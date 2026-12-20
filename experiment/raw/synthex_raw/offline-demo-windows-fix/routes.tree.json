@@ -1,0 +1,29 @@
+[
+  {
+    "strategy_prompt": "Disconnect the central carbon-carbon bond to give two two-carbon fragments.",
+    "molecule": "CCCC",
+    "in_stock": false,
+    "mapped_molecule": "[CH3:1][CH2:2][CH2:3][CH3:4]",
+    "reaction_smiles": "CC.CC>>CCCC",
+    "mapped_reaction_smiles": "[CH3:1][CH3:2].[CH3:3][CH3:4]>>[CH3:1][CH2:2][CH2:3][CH3:4]",
+    "strategy": "Central carbon-carbon disconnection",
+    "kind": "key",
+    "ops": [
+      {
+        "op": "break_bond",
+        "map_a": 2,
+        "map_b": 3
+      }
+    ],
+    "children": [
+      {
+        "molecule": "CC",
+        "in_stock": false
+      },
+      {
+        "molecule": "CC",
+        "in_stock": false
+      }
+    ]
+  }
+]

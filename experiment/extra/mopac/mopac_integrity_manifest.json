@@ -1,0 +1,368 @@
+{
+  "created_at_utc": "2026-12-10T06:10:57.524603+00:00",
+  "scope": "All files under experiment/extra/mopac, including existing PM6 source/results and new O/N regioselectivity calculations; excludes this manifest itself.",
+  "file_count": 72,
+  "hash": "SHA-256 over exact file bytes",
+  "files": [
+    {
+      "path": "experiment/extra/mopac/analyze_on_alkylation.py",
+      "size_bytes": 10651,
+      "sha256": "8a8f571f2e2c93a428380e4ecafe62618f64d11091c87fdd4710202daf1f3e63"
+    },
+    {
+      "path": "experiment/extra/mopac/build_integrity_manifest.py",
+      "size_bytes": 3598,
+      "sha256": "0bf9d8430950dacb0fd697e704bc3617a45bab3428426fd1eea712f6f60ad57c"
+    },
+    {
+      "path": "experiment/extra/mopac/build_mopac_summary.py",
+      "size_bytes": 6681,
+      "sha256": "b9c454f0309265915c345021a45f1a4364925041e73c688d0dc259ca38b7a46a"
+    },
+    {
+      "path": "experiment/extra/mopac/mopac_atomic_charges.csv",
+      "size_bytes": 14716,
+      "sha256": "3c1e9b3615a58dad61be3ee4eb4f49113b761817cac399c3da37134bfb2b60fe"
+    },
+    {
+      "path": "experiment/extra/mopac/mopac_summary.csv",
+      "size_bytes": 9396,
+      "sha256": "91442618d7f58bce339658dd3e696a240d09a0c8c6e3ed624ed3946505dc22c6"
+    },
+    {
+      "path": "experiment/extra/mopac/on_alkylation_selectivity_analysis.md",
+      "size_bytes": 3347,
+      "sha256": "2abc402cacb2d6c941cc95ec329e023963dfd528ad1b0b0187ba12237e4663a0"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/gefitinib_o_alkyl.arc",
+      "size_bytes": 4798,
+      "sha256": "e1acf0fadaf9b3f14cde9a43d8e982126a4c886d366f3e7d822bcad8868e9743"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/gefitinib_o_alkyl.aux",
+      "size_bytes": 2002296,
+      "sha256": "1fa57c30de3a01fd90110c9f44a5e6fa348168d791ce83d2e8c7617a408819d6"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/gefitinib_o_alkyl.mop",
+      "size_bytes": 2612,
+      "sha256": "524997677ae93c65e3cf3b0191433a3f577891bd9de8417a63697ef5b84515d2"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/gefitinib_o_alkyl.out",
+      "size_bytes": 67940,
+      "sha256": "2c09fde503e6636a55a607a5fd54f06d6a22b426d455be8905a3781233cfd7b5"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/gefitinib_o_alkyl.stdout.txt",
+      "size_bytes": 177,
+      "sha256": "9660ef24cc977112b87dfb42215352a4724e061decc325d569a5ece0ade9ba45"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/gefitinib_o_alkyl_rdkit_start.sdf",
+      "size_bytes": 4800,
+      "sha256": "bc62af5821a97d8ff0b20d0036ab1988f45be4cb1931ba92328b4453f2a91b04"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/on_alkylation_pm6_results.csv",
+      "size_bytes": 1310,
+      "sha256": "8c99662babb803b2986dfc4c99509d24817b20c524ed0e50594f33fe64480171"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/on_alkylation_pm6_results.json",
+      "size_bytes": 25225,
+      "sha256": "9c102c6b35acf38f2604ddb80483822636fc10119508cc5051059150673e97a8"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/phenoxide.arc",
+      "size_bytes": 3593,
+      "sha256": "600e22a72414c9f65ec382eb97cdf3bc7152bf74c1690e5f91d86ae3c90741c3"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/phenoxide.aux",
+      "size_bytes": 490682,
+      "sha256": "31aeb7dc71d4558b3b8b4e40e3253d4bd301086719b4c291d39a27753cc49b9a"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/phenoxide.mop",
+      "size_bytes": 1601,
+      "sha256": "acca73dea9210dd01166a4e4ee6263ecdc0ee517b17a5f2d0626ae5f90e1c3e4"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/phenoxide.out",
+      "size_bytes": 32573,
+      "sha256": "705e38f038b36d9f63197c3f8760ea04a2ef7d2337daaed7e04606cbb080d06a"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/phenoxide.stdout.txt",
+      "size_bytes": 86,
+      "sha256": "3d536661867957485cb1ac65f42f3825c0f245f30df25444063d3751ca18a089"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/phenoxide_rdkit_start.sdf",
+      "size_bytes": 2850,
+      "sha256": "c27805022a41db17ec38fe413812a261f1691d0b16052a53690c83a57177c295"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/phenoxide_reactive_site_charges.csv",
+      "size_bytes": 374,
+      "sha256": "252083136b41705b12e60b5247cbb7637e2d9bf0a12cd3a59865becaa36e8119"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n1_alkyl_zwitterion.arc",
+      "size_bytes": 4832,
+      "sha256": "f56f2966dc65ad2bd87dd1617fbb11d20069cbf4e9abd52fcbaa0a17b4f9dce3"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n1_alkyl_zwitterion.aux",
+      "size_bytes": 2942072,
+      "sha256": "b8796995a3043e2e2750a2147e2003b2f7f187ab700de76f2d4f1d04eeb1e464"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n1_alkyl_zwitterion.mop",
+      "size_bytes": 2628,
+      "sha256": "2e50417da3d8be62d6ec7e98d87b8bab5dee9aaa828cb2ab1b9e4279552f6000"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n1_alkyl_zwitterion.out",
+      "size_bytes": 93327,
+      "sha256": "a942015ea70aee6ebf428a3bf8a77ab559e7358f3b116b5334151e4d8ea47c3f"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n1_alkyl_zwitterion.stdout.txt",
+      "size_bytes": 205,
+      "sha256": "4b601e7f376c11a54f39ddbc13c4bbd36431c37c4ef6befd43f132af92a46ac3"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n1_alkyl_zwitterion_rdkit_start.sdf",
+      "size_bytes": 4827,
+      "sha256": "c68a3e3d4770018bce1da2a6be6f429c7f2b475525687abf59ec58d2b1a2c9de"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n3_alkyl_zwitterion.arc",
+      "size_bytes": 4830,
+      "sha256": "ac0c70c06f44442b116ce6f7a94b86e1b7d500b60fa54b7e4fe71304d9f2f061"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n3_alkyl_zwitterion.aux",
+      "size_bytes": 1653852,
+      "sha256": "f59f94e3dbf25940b907bc1dafdf6d79352fe15d3761aef018aa9c5d9b6fd786"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n3_alkyl_zwitterion.mop",
+      "size_bytes": 2628,
+      "sha256": "79992df4845a90d6dc29a05b23e83d2210106d27cabf438fbd523ee3fa2de660"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n3_alkyl_zwitterion.out",
+      "size_bytes": 59791,
+      "sha256": "7eff68458c248999f962f48bd0380eedca51df13687a4072f9f4d5f94fe050df"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n3_alkyl_zwitterion.stdout.txt",
+      "size_bytes": 205,
+      "sha256": "2f2c809c528dd79edd3fe382951363aa7fd4807d1a9755cfeaf5c00c49ee4c55"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/quinazoline_n3_alkyl_zwitterion_rdkit_start.sdf",
+      "size_bytes": 4827,
+      "sha256": "991d585d85e5ca2e0e272ec03750266ecbbdc7141b39bd0357f1590a792f501e"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_on_regioselectivity/run_metadata.json",
+      "size_bytes": 1477,
+      "sha256": "7c6f402f2e5e94ebb12bd8c46c072015831a1e55eb8a95ba93e3371dd9becf8c"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_run_diagnostics.json",
+      "size_bytes": 38276,
+      "sha256": "7b2465ced9380e463058554cb8670e020c2cb7d7ccd65236c35faf3b74a14b23"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/carbonate_conjugate_acid_bicarbonate.arc",
+      "size_bytes": 2760,
+      "sha256": "a465ab3abd04dcf8bb734247a564e0bf1cdf47229f17b953e553e6ecf867d784"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/carbonate_conjugate_acid_bicarbonate.aux",
+      "size_bytes": 15838,
+      "sha256": "51e80ad31a7dfb17635d808039a1236ca69ee560c5e118984e03328908cf54ba"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/carbonate_conjugate_acid_bicarbonate.mop",
+      "size_bytes": 403,
+      "sha256": "ea72bf1f30f757ffbeb3c8f554324c85e77d6907dabf2d3f01b85130c71fd48a"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/carbonate_conjugate_acid_bicarbonate.out",
+      "size_bytes": 8891,
+      "sha256": "071a05b97a7112325fb31998cc993922f1f3eb023d82ca3423144e4a4cfd84b2"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/carbonate_conjugate_acid_bicarbonate.stdout.txt",
+      "size_bytes": 113,
+      "sha256": "cd520841d6075f5e7a3c4d861682237aea8d9937b3f3e004769de76ee332a169"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/carbonate_conjugate_acid_bicarbonate_rdkit_start.sdf",
+      "size_bytes": 513,
+      "sha256": "74bb20fc9b1cb842e93d7f121e108faa2501ef91ae87f9bbec3125a75552ca59"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_electrophile_quinazolinol.arc",
+      "size_bytes": 3564,
+      "sha256": "2e74aa55592e195d7ca20ab03fe4a9b40cf55e463e010709e8e813d225442387"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_electrophile_quinazolinol.aux",
+      "size_bytes": 143723,
+      "sha256": "224815135ad7984093c623310119def43071a26a42bdd4b77144d5de7cb023af"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_electrophile_quinazolinol.mop",
+      "size_bytes": 1121,
+      "sha256": "37b6b82f08a06720f88118324de5cf285009b78409e6cbe220d83e3941593aaa"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_electrophile_quinazolinol.out",
+      "size_bytes": 18790,
+      "sha256": "1ef771888c56681b532e2ecda7743a901fe29004ce049b9ece66c17a4f165b9b"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_electrophile_quinazolinol.stdout.txt",
+      "size_bytes": 108,
+      "sha256": "72c6861193829daf2466e05186ae5ace4d6fdf30e8145e26248076cc9a272401"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_electrophile_quinazolinol_rdkit_start.sdf",
+      "size_bytes": 1882,
+      "sha256": "6750c295296a696c6abd845b4e49a83fd2dcb8ff51523a16914778e93ac24666"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_nucleophile_aniline.arc",
+      "size_bytes": 2505,
+      "sha256": "b98035290d6959b72a8bfe124765c4cd6b99ff328d379d8584b4d148dc545e99"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_nucleophile_aniline.aux",
+      "size_bytes": 72044,
+      "sha256": "d53c50304613505a00a0da571149ae9062157f9b92b7036308ee40c95ec11a43"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_nucleophile_aniline.mop",
+      "size_bytes": 786,
+      "sha256": "c834265c76c477c825b05dcfddf53a79ff18ceb76533dcab8b22f2137c68e1eb"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_nucleophile_aniline.out",
+      "size_bytes": 14014,
+      "sha256": "543be629855ea9fc085c90740f38b754e8230ac0d22063148e5bd61e510b0502"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_nucleophile_aniline.stdout.txt",
+      "size_bytes": 102,
+      "sha256": "e21b8277e109bdcd4f6a331b1b06a80768f6746bb6f20cca23fae320c742bd35"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step1_nucleophile_aniline_rdkit_start.sdf",
+      "size_bytes": 1273,
+      "sha256": "082bfe41cccec4ee594a47e103a6e00fc5bb4d9f37af76e7105339936fce52f1"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_electrophile_chloropropylmorpholine.arc",
+      "size_bytes": 3064,
+      "sha256": "73d11d3832966b845de2e19a0b9e2d7881708e239f1180823b08c0e02cb26f69"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_electrophile_chloropropylmorpholine.aux",
+      "size_bytes": 260519,
+      "sha256": "770aef503ff9c7f7a3d9504ff0d384c3eff977e02af725d1ba6a94e3e93a5184"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_electrophile_chloropropylmorpholine.mop",
+      "size_bytes": 1250,
+      "sha256": "a21e63203a73fc750be668a4c46f8476984667df23f9119d2e141d1041f988ac"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_electrophile_chloropropylmorpholine.out",
+      "size_bytes": 25183,
+      "sha256": "a4124c238405d33baaf3b192d2c03d77fc7604ce5540ba872700f3dab0a6db22"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_electrophile_chloropropylmorpholine.stdout.txt",
+      "size_bytes": 118,
+      "sha256": "89e73c4c2c67e1cc8c0e00c09fc55bd861f5379027daa7d00ce176746c03c003"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_electrophile_chloropropylmorpholine_rdkit_start.sdf",
+      "size_bytes": 2123,
+      "sha256": "87176d2bc4b52c925e83dc9eec33013e533d8e21d10c8bddd2ef6ff524e72a21"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_nucleophile_phenoxide.arc",
+      "size_bytes": 3595,
+      "sha256": "b3f3a8b038452678d1179954ba11f96cd4ef55aadb2ffcab039ef0c9d9492a5c"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_nucleophile_phenoxide.aux",
+      "size_bytes": 405321,
+      "sha256": "afcd4100973f2fbf4ed19b364ce429f9b04b903a11c951bc38317ab7223e406c"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_nucleophile_phenoxide.mop",
+      "size_bytes": 1637,
+      "sha256": "dd3335b1a7f8cb960e36386d78588bc1e7dc7068727591f3c68f8edc98227fe4"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_nucleophile_phenoxide.out",
+      "size_bytes": 29254,
+      "sha256": "9b6d0bbda877a4bfdbeeec8273be1c0ea6f21fbe448ba5f2c58a6de3818966b4"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_nucleophile_phenoxide.stdout.txt",
+      "size_bytes": 104,
+      "sha256": "21e801349f4a3d01426a36c050b7277c83f7ca4db241bd2415e1ddea23aef353"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_nucleophile_phenoxide_rdkit_start.sdf",
+      "size_bytes": 2850,
+      "sha256": "e435f03b74579233f2be05e433db8551185aeaef759a06f172214ebba03701ff"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_phenol_acid.arc",
+      "size_bytes": 4230,
+      "sha256": "94085f7fe6b604fcf672de5fb8bb69c68d73c969eb4fa0d2e3c109b22ea4ed41"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_phenol_acid.aux",
+      "size_bytes": 421946,
+      "sha256": "59a54395d21419cd1e35352cb0f754f3337a2a58ae8f4721f90a0cc8f77b5f2e"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_phenol_acid.mop",
+      "size_bytes": 1674,
+      "sha256": "7a0b75a301f8598ffde41b45616ac50bd6abe4bf7dfb17cdfcade411766f38fc"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_phenol_acid.out",
+      "size_bytes": 30124,
+      "sha256": "654590d78a7b00e5309d57e61dc5f8135d934981ba109a448f1498225ec6b3c0"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_phenol_acid.stdout.txt",
+      "size_bytes": 94,
+      "sha256": "9f28a2e35da3b5830c12501de54557ce027275258c6b7d86a5be0f39e05ac096"
+    },
+    {
+      "path": "experiment/extra/mopac/pm6_runs/step2_phenol_acid_rdkit_start.sdf",
+      "size_bytes": 2916,
+      "sha256": "c01cf77e5870aaa24c9679bc2cc643761233ba2f1d3ef19a5a1136cc9995e9a9"
+    },
+    {
+      "path": "experiment/extra/mopac/run_pm6.py",
+      "size_bytes": 5402,
+      "sha256": "e8438af772f47685dcd0f4ce6a397887e54eb2fbb821306e9f0e1588c4dea136"
+    }
+  ]
+}

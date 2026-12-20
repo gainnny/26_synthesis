@@ -1,0 +1,64 @@
+{
+  "target": {
+    "name": "gefitinib",
+    "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+  },
+  "planner": "AiZynthFinder 4.4.1; selected highest-scoring solved route from 100-iteration MCTS run",
+  "route_score": 0.9940398539,
+  "stock_assessment": "All three terminal precursors were marked in_stock=true by the local ZINC stock file during this run. This is a database flag, not current vendor availability.",
+  "forward_steps": [
+    {
+      "step": 1,
+      "transformation": "C4 amination of activated 4-chloroquinazoline (addition-elimination SNAr)",
+      "reactants": [
+        {
+          "name": "4-chloro-7-methoxyquinazolin-6-ol",
+          "smiles": "COc1cc2ncnc(Cl)c2cc1O",
+          "zinc_in_stock": true
+        },
+        {
+          "name": "3-chloro-4-fluoroaniline",
+          "smiles": "Nc1ccc(F)c(Cl)c1",
+          "zinc_in_stock": true
+        }
+      ],
+      "product": {
+        "name": "4-(3-chloro-4-fluoroanilino)-7-methoxyquinazolin-6-ol",
+        "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O"
+      },
+      "conditions": "The AiZynthFinder route contains no conditions. Related patent routes report displacement/condensation of 4-chloroquinazoline with 3-chloro-4-fluoroaniline; conditions vary by process."
+    },
+    {
+      "step": 2,
+      "transformation": "Phenolic O-alkylation with primary alkyl chloride (Williamson ether synthesis; SN2)",
+      "reactants": [
+        {
+          "name": "4-(3-chloro-4-fluoroanilino)-7-methoxyquinazolin-6-ol",
+          "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+          "zinc_in_stock": false,
+          "intermediate_from_step": 1
+        },
+        {
+          "name": "4-(3-chloropropyl)morpholine",
+          "smiles": "ClCCCN1CCOCC1",
+          "zinc_in_stock": true
+        }
+      ],
+      "product": {
+        "name": "gefitinib",
+        "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+      },
+      "conditions": "The AiZynthFinder route contains no conditions. Gefitinib process patents report K2CO3 in DMF and heating for this phenolic O-alkylation; one example uses KI as additive."
+    }
+  ],
+  "limitations": [
+    "AiZynthFinder predicts precursor graphs using reaction templates; it does not establish the mechanism, conditions, isolated yield, selectivity, or experimental feasibility.",
+    "The route is a planning hypothesis. Confirm the exact intermediate identity, impurity profile, and conditions against primary experimental records before lab use."
+  ],
+  "sources": [
+    "https://patents.google.com/patent/AU2008237749B2/en",
+    "https://patents.google.com/patent/WO2013180403A1/en",
+    "https://patents.google.com/patent/CN111533703B/en",
+    "https://molecularai.github.io/aizynthfinder/"
+  ]
+}
